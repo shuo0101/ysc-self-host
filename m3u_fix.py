@@ -50,9 +50,7 @@ def render(entries):
         attrs = [f'tvg-name="{esc(name)}"', f'group-title="{esc(group)}"']
         if tpl.tvg_id: attrs.append(f'tvg-id="{esc(tpl.tvg_id)}"')
         if tpl.logo: attrs.append(f'tvg-logo="{esc(tpl.logo)}"')
-        el = (tpl.meta or {}).get('elapsed')
-        extra = f' _info="rt={el}s"' if el else ''
-        inf = f"#EXTINF:-1 {' '.join(attrs)},{esc(name)}{extra}"
+        inf = f"#EXTINF:-1 {' '.join(attrs)},{esc(name)}"
         for u in urls:
             lines.append(inf)
             lines.append(u)
