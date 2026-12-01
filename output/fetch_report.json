@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T19:34:16.792262+00:00",
+  "generated_at": "2026-12-01T01:39:57.774074+00:00",
   "dedup": {
-    "removed": 6013,
-    "deduped": 13614
+    "removed": 3401,
+    "deduped": 13994
   },
   "sources": [
     {
@@ -10,105 +10,105 @@
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.2,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#2",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.16,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#3",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.22,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#4",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 296,
+      "elapsed": 0.25,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#5",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.2,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#6",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.2,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#7",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.21,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#8",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.21,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#9",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 299,
+      "elapsed": 0.19,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#10",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /vbskycn/iptv/refs/heads/master/tv/iptv4.m3u (Caused by NameResolutionError(\"HTTPSConnection(host='raw.githubusercontent.com', port=443): Failed to resolve 'raw.githubusercontent.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /vbskycn/iptv/refs/heads/master/tv/iptv4.m3u (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
       "entries": 0,
       "cached": false
     },
@@ -116,7 +116,7 @@
       "source": "static-list#11",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /vbskycn/iptv/refs/heads/master/tv/iptv4.txt (Caused by NameResolutionError(\"HTTPSConnection(host='raw.githubusercontent.com', port=443): Failed to resolve 'raw.githubusercontent.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /vbskycn/iptv/refs/heads/master/tv/iptv4.txt (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
       "entries": 0,
       "cached": false
     },
@@ -124,114 +124,117 @@
       "source": "static-list#12",
       "type": "network",
       "ok": true,
-      "entries": 1320,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 64.0,
-      "stale": true
+      "entries": 62,
+      "bytes": 16967,
+      "elapsed": 0.31,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#13",
       "type": "network",
-      "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='gitee.com', port=443): Max retries exceeded with url: /c-coming/mytv/raw/master/mytv.txt (Caused by NameResolutionError(\"HTTPSConnection(host='gitee.com', port=443): Failed to resolve 'gitee.com' ([Errno 7] No address associated with hostname)\"))",
-      "entries": 0,
-      "cached": false
+      "ok": true,
+      "entries": 315,
+      "bytes": 62538,
+      "elapsed": 0.34,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#14",
       "type": "network",
       "ok": true,
       "entries": 163,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 64257,
+      "elapsed": 0.33,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#15",
       "type": "network",
       "ok": true,
       "entries": 1285,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 287240,
+      "elapsed": 0.39,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#16",
       "type": "network",
       "ok": true,
-      "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 114.4,
-      "stale": true
+      "entries": 183,
+      "bytes": 22580,
+      "elapsed": 0.37,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#17",
       "type": "network",
       "ok": true,
       "entries": 134,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 26468,
+      "elapsed": 0.32,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#18",
       "type": "network",
       "ok": true,
       "entries": 141,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 24211,
+      "elapsed": 0.34,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#19",
       "type": "network",
       "ok": true,
       "entries": 105,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 10101,
+      "elapsed": 1.33,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#20",
       "type": "network",
       "ok": true,
-      "entries": 1741,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "entries": 1763,
+      "bytes": 557516,
+      "elapsed": 0.69,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#21",
       "type": "network",
       "ok": true,
-      "entries": 1619,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 114.4,
-      "stale": true
+      "entries": 125,
+      "bytes": 29851,
+      "elapsed": 0.15,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#22",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='fs-im-kefu.7moor-fs1.com', port=443): Max retries exceeded with url: /ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1715581924111/live1.txt (Caused by NameResolutionError(\"HTTPSConnection(host='fs-im-kefu.7moor-fs1.com', port=443): Failed to resolve 'fs-im-kefu.7moor-fs1.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "HTTP 403",
       "entries": 0,
       "cached": false
     },
@@ -240,11 +243,11 @@
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 348,
+      "elapsed": 0.2,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#24",
@@ -254,7 +257,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 64.0,
+      "cache_age_hours": 70.1,
       "stale": true
     },
     {
@@ -265,7 +268,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 114.4,
+      "cache_age_hours": 120.5,
       "stale": true
     },
     {
@@ -276,7 +279,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 114.4,
+      "cache_age_hours": 120.5,
       "stale": true
     },
     {
@@ -284,11 +287,11 @@
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 851,
+      "elapsed": 0.15,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#28",
@@ -298,7 +301,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 64.0,
+      "cache_age_hours": 70.1,
       "stale": true
     },
     {
@@ -309,14 +312,14 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 64.0,
+      "cache_age_hours": 70.1,
       "stale": true
     },
     {
       "source": "static-list#30",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv4.m3u (Caused by NameResolutionError(\"HTTPSConnection(host='live.fanmingming.com', port=443): Failed to resolve 'live.fanmingming.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv4.m3u (Caused by ConnectTimeoutError(<HTTPSConnection(host='live.fanmingming.com', port=443) at 0x755ec45e50>, 'Connection to live.fanmingming.com timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -324,7 +327,7 @@
       "source": "static-list#31",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/cctv.m3u (Caused by NameResolutionError(\"HTTPSConnection(host='live.fanmingming.com', port=443): Failed to resolve 'live.fanmingming.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/cctv.m3u (Caused by ConnectTimeoutError(<HTTPSConnection(host='live.fanmingming.com', port=443) at 0x755ec460d0>, 'Connection to live.fanmingming.com timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -333,17 +336,17 @@
       "type": "network",
       "ok": true,
       "entries": 1619,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 396412,
+      "elapsed": 0.78,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#33",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='gh-proxy.com', port=443): Max retries exceeded with url: /https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/stable.m3u (Caused by NameResolutionError(\"HTTPSConnection(host='gh-proxy.com', port=443): Failed to resolve 'gh-proxy.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "HTTP 404",
       "entries": 0,
       "cached": false
     },
@@ -351,7 +354,7 @@
       "source": "static-list#34",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /gh/Lightconer/TVBox-Sources@main/output/live.txt (Caused by NameResolutionError(\"HTTPSConnection(host='cdn.jsdelivr.net', port=443): Failed to resolve 'cdn.jsdelivr.net' ([Errno 7] No address associated with hostname)\"))",
+      "error": "ConnectionError: HTTPSConnectionPool(host='cdn.jsdelivr.net', port=443): Max retries exceeded with url: /gh/Lightconer/TVBox-Sources@main/output/live.txt (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
       "entries": 0,
       "cached": false
     },
@@ -363,7 +366,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 45.0,
+      "cache_age_hours": 51.1,
       "stale": true
     },
     {
@@ -371,28 +374,28 @@
       "type": "network",
       "ok": true,
       "entries": 158,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 32490,
+      "elapsed": 0.36,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#37",
       "type": "network",
       "ok": true,
       "entries": 18,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 3785,
+      "elapsed": 0.34,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-list#38",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='iptv-org.github.io', port=443): Max retries exceeded with url: /iptv/categories/china.m3u (Caused by NameResolutionError(\"HTTPSConnection(host='iptv-org.github.io', port=443): Failed to resolve 'iptv-org.github.io' ([Errno 7] No address associated with hostname)\"))",
+      "error": "HTTP 404",
       "entries": 0,
       "cached": false
     },
@@ -400,7 +403,7 @@
       "source": "static-list#39",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv6.m3u (Caused by NameResolutionError(\"HTTPSConnection(host='live.fanmingming.com', port=443): Failed to resolve 'live.fanmingming.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv6.m3u (Caused by ConnectTimeoutError(<HTTPSConnection(host='live.fanmingming.com', port=443) at 0x755ec46350>, 'Connection to live.fanmingming.com timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -408,7 +411,7 @@
       "source": "static-list#40",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /hwansong/ipv6tv/main/iptv6.m3u (Caused by NameResolutionError(\"HTTPSConnection(host='raw.githubusercontent.com', port=443): Failed to resolve 'raw.githubusercontent.com' ([Errno 7] No address associated with hostname)\"))",
+      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /hwansong/ipv6tv/main/iptv6.m3u (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
       "entries": 0,
       "cached": false
     },
@@ -416,7 +419,7 @@
       "source": "static-4k#41",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='dxtx.hntv.tv', port=443): Max retries exceeded with url: /live/lypd.m3u8 (Caused by NameResolutionError(\"HTTPSConnection(host='dxtx.hntv.tv', port=443): Failed to resolve 'dxtx.hntv.tv' ([Errno 7] No address associated with hostname)\"))",
+      "error": "HTTP 403",
       "entries": 0,
       "cached": false
     },
@@ -425,44 +428,44 @@
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 327,
+      "elapsed": 0.19,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "static-4k#43",
       "type": "network",
       "ok": true,
       "entries": 0,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 327,
+      "elapsed": 0.32,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "zsdc#44",
       "type": "network",
       "ok": true,
       "entries": 155,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 48073,
+      "elapsed": 0.73,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "zsdc#45",
       "type": "network",
       "ok": true,
       "entries": 155,
-      "bytes": 0,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 12.9,
-      "stale": true
+      "bytes": 49373,
+      "elapsed": 0.71,
+      "cached": false,
+      "cache_age_hours": 0,
+      "stale": false
     },
     {
       "source": "local/影视仓带台标EPG.m3u",
@@ -470,9 +473,9 @@
       "ok": true,
       "entries": 8509,
       "bytes": 2132786,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 6.4,
+      "elapsed": 0.01,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     }
   ]
