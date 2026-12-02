@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:26:34.652184+00:00",
+  "generated_at": "2026-12-02T16:23:02.295556+00:00",
   "dedup": {
     "removed": 7544,
     "deduped": 14402
@@ -13,7 +13,7 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -24,7 +24,7 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -35,7 +35,7 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -46,7 +46,7 @@
       "bytes": 296,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -57,7 +57,7 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -68,7 +68,7 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -79,7 +79,7 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -90,7 +90,7 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -101,14 +101,14 @@
       "bytes": 299,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
       "source": "static-list#10",
       "type": "network",
       "ok": false,
-      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /vbskycn/iptv/refs/heads/master/tv/iptv4.m3u (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+      "error": "ConnectionError: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /vbskycn/iptv/refs/heads/master/tv/iptv4.m3u (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Read timed out. (read timeout=20)\"))",
       "entries": 0,
       "cached": false
     },
@@ -128,7 +128,7 @@
       "bytes": 418653,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -137,7 +137,7 @@
       "ok": true,
       "entries": 315,
       "bytes": 62538,
-      "elapsed": 0.7,
+      "elapsed": 0.56,
       "cached": false,
       "cache_age_hours": 0,
       "stale": false
@@ -150,7 +150,7 @@
       "bytes": 64257,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -161,7 +161,7 @@
       "bytes": 287240,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -172,7 +172,7 @@
       "bytes": 851,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -183,7 +183,7 @@
       "bytes": 26468,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -194,7 +194,7 @@
       "bytes": 24211,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -205,7 +205,7 @@
       "bytes": 10101,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -216,7 +216,7 @@
       "bytes": 587412,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -227,7 +227,7 @@
       "bytes": 396412,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -246,7 +246,7 @@
       "bytes": 348,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -257,7 +257,7 @@
       "bytes": 396412,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -268,7 +268,7 @@
       "bytes": 32055,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -279,7 +279,7 @@
       "bytes": 123974,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -290,7 +290,7 @@
       "bytes": 851,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -301,7 +301,7 @@
       "bytes": 3785,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -312,7 +312,7 @@
       "bytes": 3785,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -339,14 +339,14 @@
       "bytes": 396412,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
       "source": "static-list#33",
       "type": "network",
       "ok": false,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='live4.tdm.com.mo', port=80): Max retries exceeded with url: /ch1/_definst_/ch1.live/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='live4.tdm.com.mo', port=80) at 0x7417893ce0>, 'Connection to live4.tdm.com.mo timed out. (connect timeout=20)'))",
+      "error": "ConnectTimeout: HTTPConnectionPool(host='live4.tdm.com.mo', port=80): Max retries exceeded with url: /ch1/_definst_/ch1.live/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='live4.tdm.com.mo', port=80) at 0x76de92ae70>, 'Connection to live4.tdm.com.mo timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -354,7 +354,7 @@
       "source": "static-list#34",
       "type": "network",
       "ok": false,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='zhibo.hkstv.tv', port=80): Max retries exceeded with url: /livestream/mutfysrq/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='zhibo.hkstv.tv', port=80) at 0x7417884b90>, 'Connection to zhibo.hkstv.tv timed out. (connect timeout=20)'))",
+      "error": "ConnectTimeout: HTTPConnectionPool(host='zhibo.hkstv.tv', port=80): Max retries exceeded with url: /livestream/mutfysrq/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='zhibo.hkstv.tv', port=80) at 0x76ded843e0>, 'Connection to zhibo.hkstv.tv timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -366,7 +366,7 @@
       "bytes": 105861,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -377,7 +377,7 @@
       "bytes": 32490,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -388,7 +388,7 @@
       "bytes": 3785,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -413,9 +413,9 @@
       "ok": true,
       "entries": 619,
       "bytes": 123974,
-      "elapsed": 1.76,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -424,9 +424,9 @@
       "ok": true,
       "entries": 158,
       "bytes": 32490,
-      "elapsed": 0.35,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -435,9 +435,9 @@
       "ok": true,
       "entries": 18,
       "bytes": 3785,
-      "elapsed": 0.56,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -452,7 +452,7 @@
       "source": "static-list#44",
       "type": "network",
       "ok": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv6.m3u (Caused by ConnectTimeoutError(<HTTPSConnection(host='live.fanmingming.com', port=443) at 0x7418081d10>, 'Connection to live.fanmingming.com timed out. (connect timeout=20)'))",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv6.m3u (Caused by ConnectTimeoutError(<HTTPSConnection(host='live.fanmingming.com', port=443) at 0x76de77d810>, 'Connection to live.fanmingming.com timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -478,9 +478,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 327,
-      "elapsed": 0.2,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -489,9 +489,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 327,
-      "elapsed": 0.27,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -500,9 +500,9 @@
       "ok": true,
       "entries": 155,
       "bytes": 48073,
-      "elapsed": 1.7,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -511,9 +511,9 @@
       "ok": true,
       "entries": 155,
       "bytes": 49373,
-      "elapsed": 2.7,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -546,9 +546,9 @@
       "ok": true,
       "entries": 314,
       "bytes": 128404,
-      "elapsed": 3.57,
-      "cached": false,
-      "cache_age_hours": 0,
+      "elapsed": 0.0,
+      "cached": true,
+      "cache_age_hours": 1.9,
       "stale": false
     },
     {
@@ -559,7 +559,7 @@
       "bytes": 128404,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     },
     {
@@ -570,7 +570,7 @@
       "bytes": 2132786,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 4.8,
+      "cache_age_hours": 6.7,
       "stale": false
     }
   ]
