@@ -11,6 +11,29 @@
     "quality_list": []
   },
   {
+    "key": "安徽卫视",
+    "name": "安徽卫视",
+    "quality": "HD",
+    "group": "📡卫视频道",
+    "candidates": 102,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
     "key": "咪咕视频#视通/q1080",
     "name": "咪咕视频_8M1080_咪视通1",
     "quality": "HD",
@@ -28,19 +51,20 @@
     "name": "CCTV-4",
     "quality": "HD",
     "group": "📺央视频道",
-    "candidates": 83,
+    "candidates": 87,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#20",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "4K",
@@ -53,17 +77,141 @@
     "name": "CCTV-1 综合",
     "quality": "",
     "group": "央视频道",
-    "candidates": 78,
+    "candidates": 80,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#20",
       "static-list#21",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n8",
+    "name": "CCTV-8 电视剧",
+    "quality": "",
+    "group": "央视频道",
+    "candidates": 77,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "8K",
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n13",
+    "name": "CCTV-13",
+    "quality": "",
+    "group": "📺央视频道",
+    "candidates": 76,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "深圳卫视",
+    "name": "深圳卫视",
+    "quality": "HD",
+    "group": "☘️广东频道",
+    "candidates": 75,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "8K",
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n6",
+    "name": "CCTV-6 电影",
+    "quality": "",
+    "group": "央视频道",
+    "candidates": 74,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#25",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n9",
+    "name": "CCTV-9",
+    "quality": "HD",
+    "group": "📺央视频道",
+    "candidates": 74,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#25",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -77,15 +225,15 @@
     "group": "📡卫视频道",
     "candidates": 74,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "8K",
@@ -94,22 +242,69 @@
     ]
   },
   {
-    "key": "cctv/n13",
-    "name": "CCTV-13",
-    "quality": "",
+    "key": "天津卫视",
+    "name": "天津卫视",
+    "quality": "HD",
+    "group": "☘️天津频道",
+    "candidates": 73,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n12",
+    "name": "CCTV-12",
+    "quality": "HD",
     "group": "📺央视频道",
     "candidates": 72,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#20",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n5",
+    "name": "CCTV-5",
+    "quality": "HD",
+    "group": "📺央视频道",
+    "candidates": 72,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -123,15 +318,15 @@
     "group": "📡卫视频道",
     "candidates": 72,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K",
@@ -140,72 +335,49 @@
     ]
   },
   {
-    "key": "深圳卫视",
-    "name": "深圳卫视",
-    "quality": "HD",
-    "group": "☘️广东频道",
-    "candidates": 72,
+    "key": "cctv/n15",
+    "name": "CCTV-15",
+    "quality": "",
+    "group": "🎵音乐频道",
+    "candidates": 71,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n2",
+    "name": "CCTV-2",
+    "quality": "HD",
+    "group": "📺央视频道",
+    "candidates": 71,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
-      "8K",
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n6",
-    "name": "CCTV-6 电影",
-    "quality": "",
-    "group": "央视频道",
-    "candidates": 71,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#25",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n8",
-    "name": "CCTV-8 电视剧",
-    "quality": "",
-    "group": "央视频道",
-    "candidates": 71,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "8K",
       "HD",
       "SD"
     ]
@@ -215,18 +387,19 @@
     "name": "CCTV-7",
     "quality": "HD",
     "group": "📺央视频道",
-    "candidates": 69,
+    "candidates": 71,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#20",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -234,44 +407,23 @@
     ]
   },
   {
-    "key": "cctv/n12",
-    "name": "CCTV-12",
-    "quality": "HD",
-    "group": "📺央视频道",
-    "candidates": 68,
+    "key": "cctv/n14",
+    "name": "CCTV-14 少儿",
+    "quality": "",
+    "group": "央视频道",
+    "candidates": 70,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#20",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n5",
-    "name": "CCTV-5",
-    "quality": "HD",
-    "group": "📺央视频道",
-    "candidates": 68,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -283,18 +435,18 @@
     "name": "CCTV-5+",
     "quality": "",
     "group": "📺央视频道",
-    "candidates": 68,
+    "candidates": 70,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
       "static-list#15",
       "static-list#17",
       "static-list#20",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -302,21 +454,47 @@
     ]
   },
   {
-    "key": "天津卫视",
-    "name": "天津卫视",
+    "key": "湖南卫视",
+    "name": "湖南卫视",
     "quality": "HD",
-    "group": "☘️天津频道",
-    "candidates": 68,
+    "group": "📡卫视频道",
+    "candidates": 70,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "8K",
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n10",
+    "name": "CCTV-10 科教",
+    "quality": "",
+    "group": "央视频道",
+    "candidates": 68,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -335,183 +513,21 @@
     "quality_list": []
   },
   {
-    "key": "cctv/n10",
-    "name": "CCTV-10 科教",
-    "quality": "",
-    "group": "央视频道",
-    "candidates": 67,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n15",
-    "name": "CCTV-15",
-    "quality": "",
-    "group": "🎵音乐频道",
-    "candidates": 67,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n2",
-    "name": "CCTV-2",
-    "quality": "HD",
-    "group": "📺央视频道",
-    "candidates": 67,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n9",
-    "name": "CCTV-9",
-    "quality": "HD",
-    "group": "📺央视频道",
-    "candidates": 67,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#25",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
     "key": "广东卫视",
     "name": "广东卫视",
     "quality": "HD",
     "group": "📡卫视频道",
     "candidates": 67,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "8K",
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "湖南卫视",
-    "name": "湖南卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 67,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "8K",
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n14",
-    "name": "CCTV-14 少儿",
-    "quality": "",
-    "group": "央视频道",
-    "candidates": 65,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "东方卫视",
-    "name": "东方卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 65,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "8K",
@@ -524,17 +540,42 @@
     "name": "浙江卫视",
     "quality": "HD",
     "group": "📡卫视频道",
-    "candidates": 65,
+    "candidates": 67,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "8K",
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "东方卫视",
+    "name": "东方卫视",
+    "quality": "HD",
+    "group": "📡卫视频道",
+    "candidates": 66,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "8K",
@@ -547,17 +588,89 @@
     "name": "湖北卫视",
     "quality": "HD",
     "group": "📡卫视频道",
-    "candidates": 65,
+    "candidates": 66,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n3",
+    "name": "CCTV-3",
+    "quality": "HD",
+    "group": "📺央视频道",
+    "candidates": 65,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n11",
+    "name": "CCTV-11",
+    "quality": "HD",
+    "group": "央视频道",
+    "candidates": 64,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "江西卫视",
+    "name": "江西卫视",
+    "quality": "HD",
+    "group": "📡卫视频道",
+    "candidates": 64,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -571,15 +684,15 @@
     "group": "卫视频道",
     "candidates": 64,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -606,15 +719,15 @@
     "group": "📡卫视频道",
     "candidates": 63,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "8K",
@@ -623,22 +736,22 @@
     ]
   },
   {
-    "key": "cctv/n3",
-    "name": "CCTV-3",
+    "key": "重庆卫视",
+    "name": "重庆卫视",
     "quality": "HD",
-    "group": "📺央视频道",
-    "candidates": 62,
+    "group": "📡卫视频道",
+    "candidates": 63,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
-      "static-list#20",
+      "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -652,37 +765,15 @@
     "group": "📡卫视频道",
     "candidates": 62,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "江西卫视",
-    "name": "江西卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 61,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -694,17 +785,18 @@
     "name": "河北卫视",
     "quality": "HD",
     "group": "卫视频道",
-    "candidates": 60,
+    "candidates": 61,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -716,17 +808,18 @@
     "name": "辽宁卫视",
     "quality": "HD",
     "group": "📡卫视频道",
-    "candidates": 60,
+    "candidates": 61,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -734,44 +827,22 @@
     ]
   },
   {
-    "key": "重庆卫视",
-    "name": "重庆卫视",
+    "key": "广西卫视",
+    "name": "广西卫视",
     "quality": "HD",
     "group": "📡卫视频道",
     "candidates": 60,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n11",
-    "name": "CCTV-11 戏曲",
-    "quality": "",
-    "group": "央视频道",
-    "candidates": 59,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -783,39 +854,18 @@
     "name": "东南卫视",
     "quality": "HD",
     "group": "📡卫视频道",
-    "candidates": 58,
+    "candidates": 59,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "安徽卫视",
-    "name": "安徽卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 58,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -829,37 +879,15 @@
     "group": "📡卫视频道",
     "candidates": 57,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "广西卫视",
-    "name": "广西卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 57,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -871,84 +899,18 @@
     "name": "贵州卫视",
     "quality": "HD",
     "group": "📡卫视频道",
-    "candidates": 55,
+    "candidates": 57,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "四川卫视",
-    "name": "四川卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 53,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "4K",
-      "8K",
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "云南卫视",
-    "name": "云南卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 52,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "陕西卫视",
-    "name": "陕西卫视",
-    "quality": "HD",
-    "group": "📡卫视频道",
-    "candidates": 51,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -960,18 +922,137 @@
     "name": "青海卫视",
     "quality": "HD",
     "group": "📡卫视频道",
-    "candidates": 51,
+    "candidates": 56,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#19",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "云南卫视",
+    "name": "云南卫视",
+    "quality": "HD",
+    "group": "📡卫视频道",
+    "candidates": 55,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "四川卫视",
+    "name": "四川卫视",
+    "quality": "HD",
+    "group": "📡卫视频道",
+    "candidates": 55,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "4K",
+      "8K",
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "陕西卫视",
+    "name": "陕西卫视",
+    "quality": "HD",
+    "group": "📡卫视频道",
+    "candidates": 54,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "cctv/n17",
+    "name": "CCTV-17 农业农村",
+    "quality": "",
+    "group": "央视频道",
+    "candidates": 52,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#20",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "4K",
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "新疆卫视",
+    "name": "新疆卫视",
+    "quality": "HD",
+    "group": "卫视频道",
+    "candidates": 51,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -985,150 +1066,16 @@
     "group": "📡卫视频道",
     "candidates": 50,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#19",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "cctv/n17",
-    "name": "CCTV-17 农业农村",
-    "quality": "",
-    "group": "央视频道",
-    "candidates": 48,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#20",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "4K",
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "新疆卫视",
-    "name": "新疆卫视",
-    "quality": "HD",
-    "group": "卫视频道",
-    "candidates": 48,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "甘肃卫视",
-    "name": "甘肃卫视",
-    "quality": "HD",
-    "group": "卫视频道",
-    "candidates": 47,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "海南卫视",
-    "name": "海南卫视",
-    "quality": "HD",
-    "group": "卫视频道",
-    "candidates": 45,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "内蒙古卫视",
-    "name": "内蒙古卫视",
-    "quality": "HD",
-    "group": "卫视频道",
-    "candidates": 43,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
-    "key": "西藏卫视",
-    "name": "西藏卫视",
-    "quality": "HD",
-    "group": "卫视频道",
-    "candidates": 43,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -1140,17 +1087,110 @@
     "name": "宁夏卫视",
     "quality": "HD",
     "group": "卫视频道",
-    "candidates": 42,
+    "candidates": 48,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "甘肃卫视",
+    "name": "甘肃卫视",
+    "quality": "HD",
+    "group": "卫视频道",
+    "candidates": 48,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "内蒙古卫视",
+    "name": "内蒙古卫视",
+    "quality": "HD",
+    "group": "卫视频道",
+    "candidates": 46,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "海南卫视",
+    "name": "海南卫视",
+    "quality": "HD",
+    "group": "卫视频道",
+    "candidates": 46,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "西藏卫视",
+    "name": "西藏卫视",
+    "quality": "HD",
+    "group": "卫视频道",
+    "candidates": 46,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#26",
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -1162,12 +1202,46 @@
     "name": "CCTV-16 奥林匹克",
     "quality": "",
     "group": "央视频道",
-    "candidates": 40,
+    "candidates": 42,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
+      "static-list#13",
+      "static-list#15",
+      "static-list#21",
+      "static-list#35"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
+    "key": "广东民生",
+    "name": "广东民生",
+    "quality": "",
+    "group": "",
+    "candidates": 42,
+    "sources": [
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15",
+      "static-list#21"
+    ],
+    "quality_list": [
+      "SD"
+    ]
+  },
+  {
+    "key": "广东珠江",
+    "name": "广东珠江",
+    "quality": "",
+    "group": "",
+    "candidates": 39,
+    "sources": [
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -1180,19 +1254,21 @@
     "key": "兵团卫视",
     "name": "兵团卫视",
     "quality": "",
-    "group": "地方频道",
-    "candidates": 32,
+    "group": "卫视频道",
+    "candidates": 35,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#26",
-      "zsdc#35"
+      "static-list#35",
+      "zsdc#49"
     ],
     "quality_list": [
+      "HD",
       "SD"
     ]
   },
@@ -1200,19 +1276,19 @@
     "key": "金鹰卡通",
     "name": "金鹰卡通",
     "quality": "SD",
-    "group": "专业",
+    "group": "",
     "candidates": 30,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#19",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -1248,29 +1324,6 @@
     ]
   },
   {
-    "key": "cetv/n1",
-    "name": "CETV-1",
-    "quality": "",
-    "group": "📺央视频道",
-    "candidates": 28,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#25",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
-  },
-  {
     "key": "cgtn(spain)",
     "name": "CGTN(Spain)",
     "quality": "HD",
@@ -1282,6 +1335,28 @@
     ],
     "quality_list": [
       "HD"
+    ]
+  },
+  {
+    "key": "cetv/n1",
+    "name": "CETV-1",
+    "quality": "",
+    "group": "📺央视频道",
+    "candidates": 27,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#12",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#25",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
     ]
   },
   {
@@ -1303,14 +1378,29 @@
     "key": "嘉佳卡通",
     "name": "嘉佳卡通",
     "quality": "SD",
-    "group": "广东",
+    "group": "",
     "candidates": 23,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
-      "static-list#14",
+      "static-list#13",
       "static-list#20"
+    ],
+    "quality_list": [
+      "SD"
+    ]
+  },
+  {
+    "key": "广东新闻",
+    "name": "广东新闻",
+    "quality": "SD",
+    "group": "地方频道",
+    "candidates": 23,
+    "sources": [
+      "static-list#13",
+      "static-list#15",
+      "static-list#21"
     ],
     "quality_list": [
       "SD"
@@ -1323,14 +1413,14 @@
     "group": "☘️湖南频道",
     "candidates": 23,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K",
@@ -1345,14 +1435,14 @@
     "group": "卫视频道",
     "candidates": 22,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -1366,9 +1456,9 @@
     "group": "央视频道",
     "candidates": 21,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#26"
     ],
     "quality_list": [
@@ -1390,24 +1480,20 @@
     ]
   },
   {
-    "key": "cetv/n2",
-    "name": "CETV-2",
-    "quality": "",
-    "group": "📺央视频道",
-    "candidates": 20,
+    "key": "翡翠台",
+    "name": "翡翠台",
+    "quality": "HD",
+    "group": "綜合",
+    "candidates": 21,
     "sources": [
-      "catchup#40",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21",
-      "static-list#25",
-      "zsdc#35"
+      "static-list#12",
+      "static-list#13",
+      "static-list#20",
+      "static-list#21"
     ],
     "quality_list": [
-      "SD"
+      "HD"
     ]
   },
   {
@@ -1417,13 +1503,13 @@
     "group": "📡 综合频道",
     "candidates": 20,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -1445,19 +1531,23 @@
     ]
   },
   {
-    "key": "翡翠台",
-    "name": "翡翠台",
-    "quality": "HD",
-    "group": "綜合",
-    "candidates": 20,
+    "key": "cetv/n2",
+    "name": "CETV-2",
+    "quality": "",
+    "group": "📺央视频道",
+    "candidates": 19,
     "sources": [
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#12",
-      "static-list#20",
-      "static-list#21"
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21",
+      "static-list#25",
+      "zsdc#49"
     ],
     "quality_list": [
-      "HD"
+      "SD"
     ]
   },
   {
@@ -1467,15 +1557,15 @@
     "group": "☘️福建频道",
     "candidates": 19,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#19",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -1495,40 +1585,21 @@
     ]
   },
   {
-    "key": "cetv/n4",
-    "name": "CETV-4",
-    "quality": "",
-    "group": "📺央视频道",
-    "candidates": 18,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#17",
-      "static-list#18",
-      "static-list#21"
-    ],
-    "quality_list": [
-      "SD"
-    ]
-  },
-  {
     "key": "三沙卫视",
     "name": "三沙卫视",
     "quality": "",
     "group": "地方频道",
     "candidates": 18,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#19",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -1559,6 +1630,24 @@
       "static-list#20"
     ],
     "quality_list": []
+  },
+  {
+    "key": "cetv/n4",
+    "name": "CETV-4",
+    "quality": "",
+    "group": "📺央视频道",
+    "candidates": 17,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#15",
+      "static-list#17",
+      "static-list#18",
+      "static-list#21"
+    ],
+    "quality_list": [
+      "SD"
+    ]
   },
   {
     "key": "newshd",
@@ -1606,13 +1695,13 @@
     "group": "🎬电影频道",
     "candidates": 15,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#18",
       "static-list#20",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -1637,13 +1726,13 @@
     "group": "📡 综合频道",
     "candidates": 15,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -1720,15 +1809,29 @@
     "group": "🧸 少儿动画",
     "candidates": 14,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
     ]
+  },
+  {
+    "key": "凤凰香港",
+    "name": "凤凰香港",
+    "quality": "",
+    "group": "🇭🇰 港澳台",
+    "candidates": 14,
+    "sources": [
+      "local/影视仓带台标EPG.m3u",
+      "static-list#15",
+      "static-list#21",
+      "static-list#35"
+    ],
+    "quality_list": []
   },
   {
     "key": "大灣區衛視",
@@ -1773,13 +1876,13 @@
     "group": "☘️上海频道",
     "candidates": 14,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#17",
       "static-list#18",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -1822,19 +1925,6 @@
       "local/影视仓带台标EPG.m3u",
       "static-list#12",
       "static-list#20"
-    ],
-    "quality_list": []
-  },
-  {
-    "key": "凤凰香港",
-    "name": "凤凰香港",
-    "quality": "",
-    "group": "🇭🇰 港澳台",
-    "candidates": 13,
-    "sources": [
-      "local/影视仓带台标EPG.m3u",
-      "static-list#15",
-      "static-list#21"
     ],
     "quality_list": []
   },
@@ -1882,11 +1972,11 @@
     "group": "地方频道",
     "candidates": 12,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -1896,11 +1986,11 @@
     "key": "iptv",
     "name": "IPTV法治",
     "quality": "8K",
-    "group": "IPTV特色",
+    "group": "",
     "candidates": 12,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15"
     ],
     "quality_list": [
@@ -1934,7 +2024,7 @@
       "static-list#18",
       "static-list#19",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -1997,11 +2087,11 @@
     "group": "☘️上海频道",
     "candidates": 12,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -2086,11 +2176,11 @@
     "group": "地方频道",
     "candidates": 11,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -2141,14 +2231,30 @@
     "group": "地方频道",
     "candidates": 11,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
+      "SD"
+    ]
+  },
+  {
+    "key": "广东体育",
+    "name": "广东体育",
+    "quality": "4K",
+    "group": "",
+    "candidates": 11,
+    "sources": [
+      "static-list#13",
+      "static-list#15",
+      "static-list#21"
+    ],
+    "quality_list": [
+      "4K",
       "SD"
     ]
   },
@@ -2163,7 +2269,7 @@
       "static-list#15",
       "static-list#17",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD"
@@ -2189,7 +2295,7 @@
     "candidates": 11,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2216,7 +2322,7 @@
     "group": "☘️上海频道",
     "candidates": 11,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21"
@@ -2247,7 +2353,7 @@
     "candidates": 11,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2287,7 +2393,7 @@
     "candidates": 11,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2333,7 +2439,7 @@
     "candidates": 10,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2365,22 +2471,6 @@
     ],
     "quality_list": [
       "8K"
-    ]
-  },
-  {
-    "key": "广东珠江",
-    "name": "广东珠江",
-    "quality": "SD",
-    "group": "地方频道",
-    "candidates": 10,
-    "sources": [
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#21"
-    ],
-    "quality_list": [
-      "SD"
     ]
   },
   {
@@ -2450,7 +2540,7 @@
     "group": "🏀体育频道",
     "candidates": 10,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21"
@@ -2468,7 +2558,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD"
@@ -2578,7 +2668,7 @@
     "candidates": 9,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2630,7 +2720,7 @@
     "candidates": 9,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2698,11 +2788,11 @@
     "group": "地方频道",
     "candidates": 9,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -2716,7 +2806,7 @@
     "group": "🏀体育频道",
     "candidates": 9,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21"
@@ -2732,11 +2822,11 @@
     "group": "成都联通直播源",
     "candidates": 9,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -2751,7 +2841,7 @@
     "candidates": 9,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2766,7 +2856,7 @@
     "group": "🎵音乐频道",
     "candidates": 9,
     "sources": [
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2845,7 +2935,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -2858,7 +2948,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -2937,7 +3027,7 @@
     "candidates": 8,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -2958,22 +3048,6 @@
     ],
     "quality_list": [
       "HD"
-    ]
-  },
-  {
-    "key": "广东体育",
-    "name": "广东体育",
-    "quality": "4K",
-    "group": "广东",
-    "candidates": 8,
-    "sources": [
-      "static-list#14",
-      "static-list#15",
-      "static-list#21"
-    ],
-    "quality_list": [
-      "4K",
-      "SD"
     ]
   },
   {
@@ -3050,7 +3124,7 @@
     "group": "📡 综合频道",
     "candidates": 8,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -3064,7 +3138,7 @@
     "group": "📡 综合频道",
     "candidates": 8,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -3086,11 +3160,11 @@
     "key": "老故事",
     "name": "老故事",
     "quality": "SD",
-    "group": "专业",
+    "group": "",
     "candidates": 8,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#17"
     ],
     "quality_list": [
@@ -3166,7 +3240,7 @@
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -3177,11 +3251,11 @@
     "group": "🎬电影频道",
     "candidates": 7,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15",
       "static-list#18",
       "static-list#21",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -3287,7 +3361,7 @@
     "candidates": 7,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -3412,7 +3486,7 @@
     "group": "☘️山东频道",
     "candidates": 7,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15",
       "static-list#21"
     ],
@@ -3754,10 +3828,10 @@
     "group": "成都联通直播源",
     "candidates": 6,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -3897,6 +3971,21 @@
     "quality_list": []
   },
   {
+    "key": "中国教育/n1",
+    "name": "中国教育1台",
+    "quality": "",
+    "group": "地方频道",
+    "candidates": 6,
+    "sources": [
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#15"
+    ],
+    "quality_list": [
+      "SD"
+    ]
+  },
+  {
     "key": "中天",
     "name": "中天",
     "quality": "",
@@ -3914,10 +4003,10 @@
     "group": "成都联通直播源",
     "candidates": 6,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -3939,10 +4028,10 @@
     "key": "佛山综合",
     "name": "佛山综合",
     "quality": "SD",
-    "group": "地方",
+    "group": "",
     "candidates": 6,
     "sources": [
-      "static-list#14",
+      "static-list#13",
       "static-list#15",
       "static-list#21"
     ],
@@ -3957,7 +4046,7 @@
     "group": "🛰️ 卫视频道",
     "candidates": 6,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -3987,7 +4076,7 @@
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -4002,24 +4091,6 @@
       "static-list#21"
     ],
     "quality_list": []
-  },
-  {
-    "key": "卡酷少儿",
-    "name": "卡酷少儿",
-    "quality": "SD",
-    "group": "专业",
-    "candidates": 6,
-    "sources": [
-      "catchup#40",
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "zsdc#35"
-    ],
-    "quality_list": [
-      "HD",
-      "SD"
-    ]
   },
   {
     "key": "叙州新闻综合",
@@ -4087,7 +4158,7 @@
     "candidates": 6,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -4101,6 +4172,21 @@
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": []
+  },
+  {
+    "key": "广西国际",
+    "name": "广西国际",
+    "quality": "",
+    "group": "☘️广西频道",
+    "candidates": 6,
+    "sources": [
+      "static-list#15",
+      "static-list#21",
+      "static-list#35"
+    ],
+    "quality_list": [
+      "SD"
+    ]
   },
   {
     "key": "德阳新闻综合",
@@ -4274,9 +4360,9 @@
     "group": "⚽ 体育频道",
     "candidates": 6,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -4492,10 +4578,10 @@
     "group": "央视频道",
     "candidates": 5,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -4684,26 +4770,29 @@
     "quality_list": []
   },
   {
-    "key": "中国教育/n1",
-    "name": "中国教育1台",
+    "key": "中国教育/n2",
+    "name": "中国教育2台",
     "quality": "",
     "group": "地方频道",
     "candidates": 5,
     "sources": [
       "local/影视仓带台标EPG.m3u",
+      "static-list#13",
       "static-list#15"
     ],
-    "quality_list": []
+    "quality_list": [
+      "SD"
+    ]
   },
   {
     "key": "中学生",
     "name": "中学生",
     "quality": "SD",
-    "group": "专业",
+    "group": "",
     "candidates": 5,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14",
+      "static-list#13",
       "static-list#17"
     ],
     "quality_list": [
@@ -4728,7 +4817,7 @@
     "group": "成都联通直播源",
     "candidates": 5,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#17"
     ],
@@ -4743,7 +4832,7 @@
     "group": "📡 综合频道",
     "candidates": 5,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -4824,6 +4913,39 @@
     ]
   },
   {
+    "key": "卡酷动画",
+    "name": "卡酷动画",
+    "quality": "SD",
+    "group": "",
+    "candidates": 5,
+    "sources": [
+      "local/影视仓带台标EPG.m3u",
+      "static-list#13",
+      "static-list#17",
+      "static-list#19"
+    ],
+    "quality_list": [
+      "SD"
+    ]
+  },
+  {
+    "key": "卡酷少儿",
+    "name": "卡酷少儿",
+    "quality": "",
+    "group": "地方频道",
+    "candidates": 5,
+    "sources": [
+      "catchup#54",
+      "local/影视仓带台标EPG.m3u",
+      "static-list#15",
+      "zsdc#49"
+    ],
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
+  },
+  {
     "key": "发现之旅",
     "name": "发现之旅",
     "quality": "",
@@ -4867,7 +4989,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD"
@@ -4933,20 +5055,6 @@
       "static-list#21"
     ],
     "quality_list": []
-  },
-  {
-    "key": "广西国际",
-    "name": "广西国际",
-    "quality": "",
-    "group": "☘️广西频道",
-    "candidates": 5,
-    "sources": [
-      "static-list#15",
-      "static-list#21"
-    ],
-    "quality_list": [
-      "SD"
-    ]
   },
   {
     "key": "广西新闻",
@@ -5046,7 +5154,7 @@
     "group": "地方频道",
     "candidates": 5,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
@@ -5670,10 +5778,10 @@
     "group": "成都联通直播源",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -5711,7 +5819,7 @@
     "group": "地方频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
@@ -5726,7 +5834,7 @@
     "group": "地方频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
@@ -5763,10 +5871,10 @@
     "group": "地方频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -5954,7 +6062,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -5967,7 +6075,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -5980,7 +6088,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -6050,10 +6158,10 @@
     "group": "卫视频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
       "static-list#26",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -6079,10 +6187,10 @@
     "group": "地方频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD",
@@ -6118,10 +6226,10 @@
     "group": "",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#18",
       "static-list#19",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -6135,21 +6243,25 @@
     "candidates": 4,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
   {
-    "key": "中国教育/n2",
-    "name": "中国教育2台",
-    "quality": "",
+    "key": "中国教育/n4",
+    "name": "中国教育4台",
+    "quality": "HD",
     "group": "地方频道",
     "candidates": 4,
     "sources": [
       "local/影视仓带台标EPG.m3u",
+      "static-list#13",
       "static-list#15"
     ],
-    "quality_list": []
+    "quality_list": [
+      "HD",
+      "SD"
+    ]
   },
   {
     "key": "中天新聞/qFHD",
@@ -6341,19 +6453,6 @@
     "quality_list": []
   },
   {
-    "key": "卡酷动画",
-    "name": "卡酷动画",
-    "quality": "",
-    "group": "🧸 少儿动画",
-    "candidates": 4,
-    "sources": [
-      "local/影视仓带台标EPG.m3u",
-      "static-list#17",
-      "static-list#19"
-    ],
-    "quality_list": []
-  },
-  {
     "key": "卫辉综合",
     "name": "卫辉综合",
     "quality": "",
@@ -6385,7 +6484,7 @@
     "candidates": 4,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -6393,11 +6492,11 @@
     "key": "国学",
     "name": "国学",
     "quality": "SD",
-    "group": "专业",
+    "group": "",
     "candidates": 4,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -6496,7 +6595,7 @@
     "group": "📡 综合频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -6523,7 +6622,7 @@
     "group": "地方频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
@@ -6538,7 +6637,7 @@
     "group": "📡 综合频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -6552,7 +6651,7 @@
     "group": "☘️山东频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21"
@@ -6568,7 +6667,7 @@
     "group": "☘️山东频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21"
@@ -6623,22 +6722,6 @@
     ],
     "quality_list": [
       "HD"
-    ]
-  },
-  {
-    "key": "广东民生",
-    "name": "广东民生",
-    "quality": "SD",
-    "group": "☘️广东频道",
-    "candidates": 4,
-    "sources": [
-      "local/影视仓带台标EPG.m3u",
-      "static-list#14",
-      "static-list#15",
-      "static-list#21"
-    ],
-    "quality_list": [
-      "SD"
     ]
   },
   {
@@ -6724,7 +6807,7 @@
     "group": "📡 综合频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -6789,7 +6872,7 @@
     "group": "地方频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15",
       "static-list#21"
@@ -6808,7 +6891,7 @@
       "static-list#17",
       "static-list#18",
       "static-list#19",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -7146,7 +7229,7 @@
     "group": "📡 综合频道",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u"
     ],
     "quality_list": [
@@ -7231,10 +7314,10 @@
     "group": "影视电影",
     "candidates": 4,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "SD"
@@ -7867,7 +7950,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -7880,7 +7963,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -8128,26 +8211,12 @@
     "group": "地方频道",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
     "quality_list": [
       "SD"
-    ]
-  },
-  {
-    "key": "中国教育/n4",
-    "name": "中国教育4台",
-    "quality": "HD",
-    "group": "地方频道",
-    "candidates": 3,
-    "sources": [
-      "local/影视仓带台标EPG.m3u",
-      "static-list#15"
-    ],
-    "quality_list": [
-      "HD"
     ]
   },
   {
@@ -8159,7 +8228,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -8326,9 +8395,9 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -8461,7 +8530,7 @@
     "sources": [
       "local/影视仓带台标EPG.m3u",
       "static-list#18",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -8472,9 +8541,9 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -8552,11 +8621,11 @@
     "key": "央视文化精品",
     "name": "央视文化精品",
     "quality": "SD",
-    "group": "专业",
+    "group": "",
     "candidates": 3,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -8684,7 +8753,7 @@
     "group": "地方频道",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
@@ -8699,9 +8768,9 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -8776,27 +8845,12 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
-    ]
-  },
-  {
-    "key": "广东新闻",
-    "name": "广东新闻",
-    "quality": "SD",
-    "group": "地方频道",
-    "candidates": 3,
-    "sources": [
-      "static-list#14",
-      "static-list#15",
-      "static-list#21"
-    ],
-    "quality_list": [
-      "SD"
     ]
   },
   {
@@ -8961,6 +9015,18 @@
     "quality_list": []
   },
   {
+    "key": "楚汉骄雄",
+    "name": "楚汉骄雄",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 3,
+    "sources": [
+      "local/影视仓带台标EPG.m3u",
+      "static-list#35"
+    ],
+    "quality_list": []
+  },
+  {
     "key": "武义新闻综合",
     "name": "武义新闻综合",
     "quality": "HD",
@@ -9077,9 +9143,9 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -9171,6 +9237,18 @@
     "quality_list": []
   },
   {
+    "key": "洗冤录",
+    "name": "洗冤录",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 3,
+    "sources": [
+      "local/影视仓带台标EPG.m3u",
+      "static-list#35"
+    ],
+    "quality_list": []
+  },
+  {
     "key": "洛阳",
     "name": "洛阳",
     "quality": "",
@@ -9200,7 +9278,7 @@
     "group": "地方频道",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15",
       "static-list#21"
     ],
@@ -9215,7 +9293,7 @@
     "group": "地方频道",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
@@ -9243,9 +9321,9 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -9321,9 +9399,9 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -9386,9 +9464,9 @@
     "group": "成都联通直播源",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -9451,7 +9529,7 @@
     "group": "地方频道",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15",
       "static-list#21"
     ],
@@ -9897,7 +9975,7 @@
     "group": "地方频道",
     "candidates": 3,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "local/影视仓带台标EPG.m3u",
       "static-list#15"
     ],
@@ -10535,7 +10613,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -10547,7 +10625,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -10559,7 +10637,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -10571,7 +10649,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -10583,7 +10661,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -10595,7 +10673,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -10607,7 +10685,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -12656,11 +12734,11 @@
     "key": "佛山南海",
     "name": "佛山南海",
     "quality": "SD",
-    "group": "地方",
+    "group": "",
     "candidates": 2,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -12670,11 +12748,11 @@
     "key": "佛山顺德",
     "name": "佛山顺德",
     "quality": "SD",
-    "group": "地方",
+    "group": "",
     "candidates": 2,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -14501,7 +14579,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -14515,7 +14593,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -14552,7 +14630,7 @@
     "candidates": 2,
     "sources": [
       "static-list#17",
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -14756,11 +14834,11 @@
     "key": "广东影视",
     "name": "广东影视",
     "quality": "4K",
-    "group": "广东",
+    "group": "",
     "candidates": 2,
     "sources": [
       "local/影视仓带台标EPG.m3u",
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "4K"
@@ -15773,7 +15851,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -15829,17 +15907,6 @@
     "name": "楚天音乐广播",
     "quality": "",
     "group": "📻 广播电台",
-    "candidates": 2,
-    "sources": [
-      "local/影视仓带台标EPG.m3u"
-    ],
-    "quality_list": []
-  },
-  {
-    "key": "楚汉骄雄",
-    "name": "楚汉骄雄",
-    "quality": "",
-    "group": "📡 综合频道",
     "candidates": 2,
     "sources": [
       "local/影视仓带台标EPG.m3u"
@@ -16154,11 +16221,11 @@
     "key": "汽摩",
     "name": "汽摩",
     "quality": "SD",
-    "group": "专业",
+    "group": "",
     "candidates": 2,
     "sources": [
-      "catchup#40",
-      "static-list#14"
+      "catchup#54",
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -16360,17 +16427,6 @@
     "quality_list": []
   },
   {
-    "key": "洗冤录",
-    "name": "洗冤录",
-    "quality": "",
-    "group": "📡 综合频道",
-    "candidates": 2,
-    "sources": [
-      "local/影视仓带台标EPG.m3u"
-    ],
-    "quality_list": []
-  },
-  {
     "key": "洛阳文旅",
     "name": "洛阳文旅",
     "quality": "",
@@ -16437,7 +16493,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -16463,7 +16519,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -16704,7 +16760,7 @@
     "group": "市级频道",
     "candidates": 2,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -17128,7 +17184,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -17142,7 +17198,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -18901,7 +18957,7 @@
     "group": "县级频道",
     "candidates": 2,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -19480,7 +19536,7 @@
     "group": "地方频道",
     "candidates": 2,
     "sources": [
-      "catchup#40",
+      "catchup#54",
       "static-list#15"
     ],
     "quality_list": [
@@ -20333,7 +20389,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -20372,7 +20428,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -20411,7 +20467,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -20424,7 +20480,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "4K"
@@ -24713,10 +24769,10 @@
     "key": "iptv/n3+",
     "name": "IPTV3+",
     "quality": "SD",
-    "group": "IPTV特色",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -24748,10 +24804,10 @@
     "key": "iptv/n5+",
     "name": "IPTV5+",
     "quality": "SD",
-    "group": "IPTV特色",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -24783,10 +24839,10 @@
     "key": "iptv/n6+",
     "name": "IPTV6+",
     "quality": "SD",
-    "group": "IPTV特色",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -24796,10 +24852,10 @@
     "key": "iptv/n8+",
     "name": "IPTV8+",
     "quality": "SD",
-    "group": "IPTV特色",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -27211,7 +27267,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -27444,6 +27500,17 @@
     "candidates": 1,
     "sources": [
       "static-list#20"
+    ],
+    "quality_list": []
+  },
+  {
+    "key": "shuozhounewscomprehensivechannel",
+    "name": "Shuozhou News Comprehensive Channel",
+    "quality": "",
+    "group": "News",
+    "candidates": 1,
+    "sources": [
+      "static-list#36"
     ],
     "quality_list": []
   },
@@ -29162,6 +29229,17 @@
     "quality_list": []
   },
   {
+    "key": "yanbiancinesecomprehensivechannel[not24/7]",
+    "name": "Yanbian Cinese Comprehensive Channel [Not 24/7]",
+    "quality": "",
+    "group": "General",
+    "candidates": 1,
+    "sources": [
+      "static-list#36"
+    ],
+    "quality_list": []
+  },
+  {
     "key": "yanbiansatellitetv(576p)",
     "name": "Yanbian Satellite TV (576p)",
     "quality": "",
@@ -29545,7 +29623,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -31472,7 +31550,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -31520,7 +31598,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -31533,7 +31611,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -31638,7 +31716,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -31677,7 +31755,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -32052,10 +32130,10 @@
     "key": "中山综合",
     "name": "中山综合",
     "quality": "SD",
-    "group": "地方",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -32169,7 +32247,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -32204,7 +32282,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -32217,7 +32295,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -32230,7 +32308,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -32254,7 +32332,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -32278,7 +32356,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -32673,7 +32751,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -32809,7 +32887,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -33609,7 +33687,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -33719,7 +33797,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -34033,7 +34111,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -34046,7 +34124,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -34330,10 +34408,10 @@
     "key": "佛山城市生活",
     "name": "佛山城市生活",
     "quality": "SD",
-    "group": "地方",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -34931,7 +35009,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -35012,7 +35090,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -35278,7 +35356,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -35291,7 +35369,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -35750,7 +35828,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -35794,7 +35872,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -36230,6 +36308,17 @@
     "quality_list": []
   },
   {
+    "key": "刑事侦缉档案",
+    "name": "刑事侦缉档案",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 1,
+    "sources": [
+      "static-list#35"
+    ],
+    "quality_list": []
+  },
+  {
     "key": "刘也变",
     "name": "刘也变z",
     "quality": "",
@@ -36325,6 +36414,17 @@
     "candidates": 1,
     "sources": [
       "local/影视仓带台标EPG.m3u"
+    ],
+    "quality_list": []
+  },
+  {
+    "key": "创世纪",
+    "name": "创世纪",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 1,
+    "sources": [
+      "static-list#35"
     ],
     "quality_list": []
   },
@@ -37062,7 +37162,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": [
       "HD"
@@ -37108,7 +37208,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -37152,7 +37252,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -37510,7 +37610,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -37710,7 +37810,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "HD"
@@ -37745,7 +37845,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39057,7 +39157,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39644,7 +39744,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39657,7 +39757,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39670,7 +39770,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39683,7 +39783,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39696,7 +39796,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39709,7 +39809,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39722,7 +39822,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39735,7 +39835,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39748,7 +39848,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39761,7 +39861,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39774,7 +39874,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39787,7 +39887,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39800,7 +39900,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39813,7 +39913,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39826,7 +39926,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39839,7 +39939,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39852,7 +39952,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39865,7 +39965,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39878,7 +39978,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39891,7 +39991,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39904,7 +40004,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39917,7 +40017,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39930,7 +40030,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39943,7 +40043,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39956,7 +40056,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39969,7 +40069,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39982,7 +40082,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -39995,7 +40095,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -40008,7 +40108,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -40021,7 +40121,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "4K"
@@ -40341,7 +40441,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -40499,7 +40599,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -41466,7 +41566,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -41543,7 +41643,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -41556,7 +41656,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -41719,6 +41819,17 @@
     "quality_list": []
   },
   {
+    "key": "大唐双龙传",
+    "name": "大唐双龙传",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 1,
+    "sources": [
+      "static-list#35"
+    ],
+    "quality_list": []
+  },
+  {
     "key": "大坑侦探社",
     "name": "大坑侦探社",
     "quality": "",
@@ -41792,6 +41903,17 @@
     "candidates": 1,
     "sources": [
       "static-list#15"
+    ],
+    "quality_list": []
+  },
+  {
+    "key": "大时代",
+    "name": "大时代",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 1,
+    "sources": [
+      "static-list#35"
     ],
     "quality_list": []
   },
@@ -42503,7 +42625,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -42710,6 +42832,17 @@
     "quality_list": []
   },
   {
+    "key": "妙手仁心",
+    "name": "妙手仁心",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 1,
+    "sources": [
+      "static-list#35"
+    ],
+    "quality_list": []
+  },
+  {
     "key": "姜辣棒骨",
     "name": "姜辣棒骨",
     "quality": "",
@@ -42749,7 +42882,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -42762,7 +42895,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -43091,7 +43224,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -43115,7 +43248,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -43128,7 +43261,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -43185,7 +43318,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -43835,7 +43968,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -43995,7 +44128,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -44346,7 +44479,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -44359,7 +44492,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -44924,7 +45057,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -44935,7 +45068,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -45234,7 +45367,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -45451,7 +45584,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -45842,7 +45975,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -45852,10 +45985,10 @@
     "key": "岭南戏曲",
     "name": "岭南戏曲",
     "quality": "SD",
-    "group": "广东",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -45868,7 +46001,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -45938,7 +46071,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -46087,7 +46220,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -46347,6 +46480,17 @@
     "quality_list": []
   },
   {
+    "key": "常看频道",
+    "name": "常看频道",
+    "quality": "",
+    "group": "",
+    "candidates": 1,
+    "sources": [
+      "static-list#13"
+    ],
+    "quality_list": []
+  },
+  {
     "key": "幕撩",
     "name": "幕撩",
     "quality": "",
@@ -46408,7 +46552,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -46421,7 +46565,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -46504,7 +46648,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -46639,10 +46783,10 @@
     "key": "广东少儿",
     "name": "广东少儿",
     "quality": "SD",
-    "group": "广东",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -46663,10 +46807,10 @@
     "key": "广东现代教育",
     "name": "广东现代教育",
     "quality": "SD",
-    "group": "广东",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -46676,10 +46820,10 @@
     "key": "广东移动",
     "name": "广东移动",
     "quality": "SD",
-    "group": "广东",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -46689,10 +46833,10 @@
     "key": "广东经济科教",
     "name": "广东经济科教",
     "quality": "SD",
-    "group": "广东",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -47114,7 +47258,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -47592,7 +47736,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -47792,7 +47936,7 @@
     "group": "特色频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -48000,7 +48144,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -48048,7 +48192,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -48061,7 +48205,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -48511,7 +48655,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -48647,7 +48791,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -49249,7 +49393,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -49570,7 +49714,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -49860,7 +50004,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50169,7 +50313,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50204,7 +50348,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50659,7 +50803,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50806,7 +50950,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50819,7 +50963,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50887,7 +51031,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50900,7 +51044,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -50959,7 +51103,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -51361,7 +51505,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -52180,7 +52324,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -52296,7 +52440,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -52434,7 +52578,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -52460,7 +52604,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -52805,7 +52949,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -53358,7 +53502,7 @@
     "group": "特色频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -53371,7 +53515,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -54488,7 +54632,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -54545,7 +54689,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -54558,7 +54702,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -54571,7 +54715,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -54584,7 +54728,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -54816,7 +54960,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -56527,10 +56671,10 @@
     "key": "河源生活",
     "name": "河源生活",
     "quality": "SD",
-    "group": "地方",
+    "group": "",
     "candidates": 1,
     "sources": [
-      "static-list#14"
+      "static-list#13"
     ],
     "quality_list": [
       "SD"
@@ -56613,7 +56757,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -56659,7 +56803,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -56722,7 +56866,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -56735,7 +56879,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -56902,7 +57046,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -57218,7 +57362,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -57231,7 +57375,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -57244,7 +57388,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -57257,7 +57401,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -57303,7 +57447,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -57316,7 +57460,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -57351,7 +57495,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -58222,7 +58366,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -58235,7 +58379,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -58336,7 +58480,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -58349,7 +58493,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -58362,7 +58506,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -58375,7 +58519,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -59767,7 +59911,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -59802,7 +59946,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -59815,7 +59959,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -59984,7 +60128,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -59997,7 +60141,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -60010,7 +60154,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -60023,7 +60167,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -60484,7 +60628,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -60640,7 +60784,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -60798,7 +60942,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -60809,7 +60953,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -60820,7 +60964,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -60831,7 +60975,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -61447,7 +61591,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -61460,7 +61604,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -62691,7 +62835,7 @@
     "group": "特色频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -62858,7 +63002,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -63172,7 +63316,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -63505,7 +63649,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -63699,7 +63843,7 @@
     "group": "特色频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -64353,7 +64497,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -64366,7 +64510,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -64621,7 +64765,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -65076,7 +65220,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -65087,7 +65231,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -65221,7 +65365,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -65232,7 +65376,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -65375,7 +65519,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -65421,7 +65565,7 @@
     "group": "特色频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -65687,7 +65831,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -66331,7 +66475,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -66355,7 +66499,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -66423,7 +66567,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -66601,7 +66745,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -66746,7 +66890,7 @@
     "group": "咪视界",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "4K"
@@ -67128,7 +67272,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67332,7 +67476,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67389,7 +67533,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67402,7 +67546,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67415,7 +67559,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67450,7 +67594,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67507,7 +67651,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67520,7 +67664,7 @@
     "group": "市级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67768,7 +67912,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -67792,7 +67936,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -67858,7 +68002,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -68579,7 +68723,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -68636,7 +68780,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -70630,7 +70774,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -70643,7 +70787,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -71515,7 +71659,7 @@
     "group": "四川",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -72090,7 +72234,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -72125,7 +72269,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -72338,7 +72482,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -72671,6 +72815,17 @@
     "candidates": 1,
     "sources": [
       "local/影视仓带台标EPG.m3u"
+    ],
+    "quality_list": []
+  },
+  {
+    "key": "陀枪师姐",
+    "name": "陀枪师姐",
+    "quality": "",
+    "group": "其他频道",
+    "candidates": 1,
+    "sources": [
+      "static-list#35"
     ],
     "quality_list": []
   },
@@ -73145,7 +73300,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -73382,7 +73537,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -73395,7 +73550,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -73408,7 +73563,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -73421,7 +73576,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -73434,7 +73589,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -73561,7 +73716,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -74041,7 +74196,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -74591,7 +74746,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -74698,7 +74853,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -74854,7 +75009,7 @@
     "group": "其他",
     "candidates": 1,
     "sources": [
-      "zsdc#35"
+      "zsdc#49"
     ],
     "quality_list": []
   },
@@ -74898,7 +75053,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -74911,7 +75066,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -75432,7 +75587,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -75445,7 +75600,7 @@
     "group": "山东频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
@@ -75860,7 +76015,7 @@
     "group": "县级频道",
     "candidates": 1,
     "sources": [
-      "catchup#40"
+      "catchup#54"
     ],
     "quality_list": [
       "SD"
