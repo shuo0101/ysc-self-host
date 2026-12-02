@@ -41,7 +41,7 @@ live:
     - "inputs/SDM-Unicast-Qingdao.m3u"   # 山东移动单播·青岛分册 314 频道（276 条自带回看）
     - "inputs/SDM-Unicast.m3u"        # 通用分册（如需可取消注释）
     - "inputs/china_mobile.m3u"       # Gitee 分册，抓到后再
-    - "https://api.github.com/repos/sggc/SDU-IPTV-PRO/contents/SDM-Unicast/SDM-Unicast-Qingdao.m3u?ref=main"
+    - "https://gh-proxy.com/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/SDM-Unicast/SDM-Unicast-Qingdao.m3u"
 
   # ── 第 1 组：官方/长期静态源（无需鉴权，固定直链）──
   urls_static:
@@ -216,8 +216,8 @@ probe:
   # 每频道送入探测的候选线路数：min 起步，max 封顶
   # 国内源排在最前先测，达标后多余的不测，省 Actions 时长
   candidate_pool:
-    min: 10
-    max: 20          # 每频道最多探测 20 条
+    min: 15
+    max: 30          # 每频道最多探测 30 条
 
 # ============================================================
 #  点播源发现
