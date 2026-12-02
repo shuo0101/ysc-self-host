@@ -31,6 +31,18 @@ live:
 #           某档线路不够时，用其它画质补齐，总数不超过 12。
 # ═══════════════════════════════════════════════════════════
 
+  # ── 第 0 组：时移/回看源（单独分组，只有这里的源会被打 catchup）──
+  # 说明：
+  #   1) 清单里自带 catchup 的条目 → 原样透传，作者写的 startTime 宏不会被改写
+  #   2) 清单里没带但命中下方 catchup.match 的条目 → 按 catchup.source 追加
+  #   3) 其它任何源（urls_static / local_dir 里的普通清单）→ URL 一个字节都不动
+  # 优先级：写本地文件路径最稳（离线可用，且每轮不白等超时）
+  urls_catchup:
+    - "inputs/SDM-Unicast-Qingdao.m3u"   # 山东移动单播·青岛分册 314 频道（276 条自带回看）
+    - "inputs/SDM-Unicast.m3u"        # 通用分册（如需可取消注释）
+    - "inputs/china_mobile.m3u"       # Gitee 分册，抓到后再
+    - "https://api.github.com/repos/sggc/SDU-IPTV-PRO/contents/SDM-Unicast/SDM-Unicast-Qingdao.m3u?ref=main"
+
   # ── 第 1 组：官方/长期静态源（无需鉴权，固定直链）──
   urls_static:
     # 浙江系（1080p）
@@ -43,31 +55,19 @@ live:
     - "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
     - "https://ali-m-l.cztv.com/channels/lantian/channel011/1080p.m3u8"
     - "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
-    # zdbs
-    - "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.m3u"
-    - "https://raw.githubusercontent.com/vbskycn/iptv/refs/heads/master/tv/iptv4.txt"
-    # Gitee c-coming/mytv（个人维护，主力是 mytv2.txt）
-    - "https://gitee.com/c-coming/mytv/raw/master/mytv2.txt"
-    - "https://gitee.com/c-coming/mytv/raw/master/mytv.txt"
-    - "https://gitee.com/c-coming/mytv/raw/master/IPTV.txt"
-    # Gitee scljy/mytv（联通/四川联通源，国内直连）
-    - "https://gitee.com/scljy/mytv/raw/master/%E5%9B%BD%E5%86%85%E7%94%B5%E8%A7%86%E7%9B%B4%E6%92%AD%E6%BA%90.m3u"
-    - "https://gitee.com/scljy/mytv/raw/master/beijing_unicom_new.txt"
-    - "https://gitee.com/scljy/mytv/raw/master/SCLT1018.m3u"
-    - "https://gitee.com/scljy/mytv/raw/master/sc-unicom01.m3u"
-    - "https://gitee.com/scljy/mytv/raw/master/sclt-iptv.m3u8"
-
-    # epg.pw / 8.138.7.223（同一站，WAF 拦非浏览器请求）
-    - "https://epg.pw/test_channels.m3u"
-    - "http://8.138.7.223/live.txt"
-    - "https://fs-im-kefu.7moor-fs1.com/ly/4d2c3f00-7d4c-11e5-af15-41bf63ae4ea0/1715581924111/live1.txt"
+    # 北邮 IPTV（地方台）
+    - "http://ivi.bupt.edu.cn/hls/btv1.m3u8"
+    - "http://ivi.bupt.edu.cn/hls/gdhd.m3u8"
+    - "http://ivi.bupt.edu.cn/hls/qhtv.m3u8"
+    - "http://ivi.bupt.edu.cn/hls/jxtv.m3u8"
+    - "http://ivi.bupt.edu.cn/hls/tjtv.m3u8"
     # 4K / 纯享
     - "https://event.pull.hebtv.com:443/live/live101.m3u8"
     - "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8"
-    - "https://raw.bgithub.xyz/Ftindy/IPTV-URL/main/IPTV.m3u"
     # 省级官方 HLS（1080p）
     - "https://test1.live.sdetv.com.cn/live/dianshizhibo/playlist.m3u8"
-    - "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"    # 港澳静态源
+    - "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
+    # 港澳静态源
     - "http://live4.tdm.com.mo:80/ch1/_definst_/ch1.live/playlist.m3u8"
     - "http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8"
     # 当前活跃的公开聚合站
@@ -181,6 +181,33 @@ live:
     delay: 0.15
     stability: 0.25
 
+  # ============================================================
+  #  回看（catchup）
+  #  enabled : 总开关，false 则完全不输出 catchup 属性
+  #  match   : 源清单名 / URL 含这些关键词才追加参数（命中 urls_catchup 分组）
+  #            建议只写具体分册名，不要用 "inputs/" 这种过宽的词，
+  #            否则 local_dir 里的普通源也会被误加回看参数
+  #  source  : 源清单【没带】catchup 时才用的模板
+  #            · PLTV 架构：?timeshift=${offset}
+  #            · 需要绝对时间：?utc=${start} 或 ?startTime=${(b)10}&endTime=${(e)10}
+  #            若以 http 开头，还会校验 host 与正片一致才追加（防跨站拼错）
+  #  days    : 回看天数，仅追加模式输出
+  # ============================================================
+  catchup:
+    enabled: true
+    type: "append"
+    days: 7
+    source: "?timeshift=${offset}"
+    match:
+      - "SDM-Unicast-Qingdao"
+      - "SDM-Unicast"
+      - "china_mobile"
+      - "SDM-Multicast"
+      - "mobile.m3u"
+      - "IPTV-Mobile"
+      - "c-coming/mytv"
+      - "scljy/mytv"
+
 # ============================================================
 #  探测参数
 # ============================================================
@@ -209,6 +236,11 @@ discover:
 #        请保持两者来自同一项目，避免频道 ID 错配。
 # ============================================================
 epg:
+  # 本地 EPG 文件（.xml / .xml.gz）存在时优先用本地，用于把 tvg-id 修正成
+  # EPG 里的真实 channel id，解决"央视没节目单"。设为 false 可关闭修正。
+  enabled: true
+  # 本地文件搜索顺序：epg/ → data/ → epg_cache/ → 项目根目录
+  # 把你下载好的 xml/xml.gz 放进 epg/ 目录即可，无需改配置
   primary: "https://epg.zsdc.eu.org/t.xml.gz"
   backups:
     - "https://baoer.org.cn/e.xml.gz"

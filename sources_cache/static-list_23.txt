@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:598695601
+#EXT-X-TARGETDURATION:5
+#EXTINF:4.320,
+live101-598695601.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000
+#EXTINF:4.440,
+live101-598695602.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000
+#EXTINF:3.400,
+live101-598695603.ts?ctyun_app=live&ctyun_stream=live101&ctyun_rate=0.000

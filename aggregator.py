@@ -99,6 +99,9 @@ class Entry:
     quality: str = ""                # 8K / 4K / HD / SD
     tvg_id: str = ""
     logo: str = ""
+    catchup: str = ""            # 源清单自带的 catchup 模式（如 default / append）
+    catchup_source: str = ""     # 源清单自带的 catchup-source（回看 URL 模板）
+    origin_src: str = ""         # 来自哪个源清单（urls_catchup 命中判断用）
     meta: dict = field(default_factory=dict)
     raw_line: str = ""
 
@@ -481,6 +484,8 @@ def build_sources(cfg: dict) -> List[dict]:
         ("urls_refresh", "refresh", {"tags": ["refresh"]}),
         ("urls_zsdc", "zsdc", {}),
         ("urls_custom", "custom", {}),
+        # 时移/回看源：单独分组，只有这些源会被打 catchup 标记
+        ("urls_catchup", "catchup", {"tags": ["catchup"]}),
     ]
     for key, label, extra in groups:
         for u in (live_cfg.get(key, []) or []):
@@ -908,6 +913,9 @@ def _parse_m3u(text: str, src: dict) -> List[Entry]:
                     logo=logo, quality=quality,
                     source=src.get("name", ""),
                     source_type=src.get("source_type", "network"),
+                    catchup=cur["attrs"].get("catchup", "") or "",
+                    catchup_source=cur["attrs"].get("catchup-source", "") or "",
+                    origin_src=src.get("name", "") or "",
                 ))
             cur = None
     return out
@@ -916,7 +924,8 @@ def _parse_m3u(text: str, src: dict) -> List[Entry]:
 def _parse_extinf_attrs(line: str) -> dict:
     """从 #EXTINF 行提取 tvg-xxx / group-title 等属性"""
     attrs: dict = {}
-    for k in ("tvg-id", "tvg-name", "tvg-logo", "group-title", "group"):
+    for k in ("tvg-id", "tvg-name", "tvg-logo", "group-title", "group",
+              "catchup", "catchup-source", "catchup-days"):
         m = re.search(rf'{k}="([^"]*)"', line)
         if m:
             attrs[k] = m.group(1)
@@ -956,6 +965,7 @@ def _parse_txt_live(text: str, src: dict) -> List[Entry]:
             url=url, name=name, group=current_group,
             quality=quality, source=src.get("name", ""),
             source_type=src.get("source_type", "network"),
+            origin_src=src.get("name", "") or "",
         ))
     return out
 
@@ -985,6 +995,7 @@ def _parse_static_source(src: dict) -> List[Entry]:
             source_type="static",
             tvg_id=item.get("tvg_id", "") if isinstance(item, dict) else "",
             logo=item.get("logo", "") if isinstance(item, dict) else "",
+            origin_src=src.get("name", "") or "",
         ))
     return out
 
@@ -2106,7 +2117,7 @@ def aggregate_live(cfg: dict) -> dict:
                     f"{', '.join(fail_channels[:10])}")
 
     # ── 输出 ──
-    _write_m3u(outdir / "live.m3u", live_out)
+    _write_m3u(outdir / "live.m3u", live_out, cfg)
     _write_txt(outdir / "live.txt", live_out)
     _write_db(cfg, live_out, quality_cnt, st1)
 
@@ -2135,9 +2146,197 @@ def aggregate_live(cfg: dict) -> dict:
 def _esc(s: str) -> str:
     return (s or "").replace('"', "&quot;").replace("\n", " ").replace(",", "，")
 
-def _write_m3u(path: Path, entries: List[Entry]) -> None:
-    import m3u_fix
-    path.write_text(m3u_fix.render(entries), encoding="utf-8")
+
+# ═════════════════════════════════════════════════════════════
+#  回看（catchup）处理
+#  · 源清单自带 catchup  → 原样透传，绝不改写（作者的 startTime 宏等）
+#  · 源清单没带但命中 live.catchup.match → 按配置追加
+#  · 其余源 → 一个字节都不动
+# ═════════════════════════════════════════════════════════════
+
+def _catchup_cfg(cfg: dict) -> dict:
+    return (cfg.get("live", {}) or {}).get("catchup", {}) or {}
+
+
+def _match_catchup_src(origin: str, keywords: List[str]) -> bool:
+    """源清单名 / URL 是否命中时移源关键词"""
+    if not origin or not keywords:
+        return False
+    o = origin.lower()
+    return any(kw and kw.lower() in o for kw in keywords)
+
+
+def _origin_host(url: str) -> str:
+    """取 URL 的 host（小写，不含端口），用于判断回看地址是否与正片同源"""
+    if not url:
+        return ""
+    m = re.match(r'^[a-zA-Z][a-zA-Z0-9+.\-]*://([^/:?#]+)', url.strip())
+    return m.group(1).lower() if m else ""
+
+
+def _same_origin(a: str, b: str) -> bool:
+    """两个 URL 是否同一 host；任一解析不出来则视为不同源（保守：不追加）"""
+    ha, hb = _origin_host(a), _origin_host(b)
+    if not ha or not hb:
+        return False
+    if ha == hb:
+        return True
+    # 允许 ucdn / ucdn-zte 这类同域前缀差异吗？不允许：作者正是靠这点区分有无回看
+    return False
+
+
+# 源清单解析缓存：origin -> {"hosts": set, "cu_names": set}
+_SRC_CU_CACHE: dict = {}
+
+
+def _scan_src_catchup(origin: str) -> dict:
+    """
+    扫一遍源清单原文，得到两样东西（按 origin 缓存，一份清单只扫一次）：
+      hosts    : 所有 catchup-source 的 host —— 作者配过回看的 CDN
+      cu_names : 【自带 catchup 的频道名】集合 —— 关键判据
+    作者是"按频道"决定给不给回看的（睛彩/咪视界故意不给），
+    所以判断某条线路该不该加回看，要看同名频道在清单里有没有自带 catchup，
+    而不是只看 CDN host。
+    """
+    if not origin:
+        return {"hosts": set(), "cu_names": set()}
+    if origin in _SRC_CU_CACHE:
+        return _SRC_CU_CACHE[origin]
+    hosts: set = set()
+    cu_names: set = set()
+    try:
+        p = Path(origin)
+        if p.is_file():
+            txt = p.read_text(encoding="utf-8", errors="ignore")
+            cur_name = ""
+            for line in txt.splitlines():
+                if line.startswith("#EXTINF"):
+                    mn = re.search(r'tvg-name="([^"]*)"', line)
+                    if not mn:
+                        mt = re.search(r"#EXTINF[^\n]*?,\s*(.*)$", line)
+                        cur_name = (mt.group(1).strip() if mt else "")
+                    else:
+                        cur_name = mn.group(1)
+                    if "catchup=" in line:
+                        cu_names.add(cur_name.strip())
+                        for m in re.finditer(r'catchup-source="([^"]+)"', line):
+                            h = _origin_host(m.group(1))
+                            if h:
+                                hosts.add(h)
+    except Exception:
+        pass
+    _SRC_CU_CACHE[origin] = {"hosts": hosts, "cu_names": cu_names}
+    return _SRC_CU_CACHE[origin]
+
+
+def _catchup_attrs(e: "Entry", cfg: dict) -> str:
+    """返回该条目应输出的 catchup 属性串（可能为空）"""
+    cc = _catchup_cfg(cfg)
+    # ① 源自带：原样保留
+    if e.catchup:
+        out = f' catchup="{_esc(e.catchup)}"'
+        if e.catchup_source:
+            out += f' catchup-source="{_esc(e.catchup_source)}"'
+        return out
+    # ② 未启用
+    if not cc.get("enabled"):
+        return ""
+    # ③ 命中关键词才追加
+    if not _match_catchup_src(e.origin_src, cc.get("match", []) or []):
+        return ""
+    # ③-b 保险：source 是完整回看 URL 时，host 必须与正片一致，
+    #     否则该频道本就不该有回看（如 ucdn-zte 的睛彩/咪视界系列）
+    src0 = cc.get("source", "") or ""
+    info = _scan_src_catchup(e.origin_src)
+    if src0.startswith("http"):
+        # 绝对回看 URL：host 必须与正片一致
+        if not _same_origin(src0, e.url):
+            return ""
+    else:
+        # 相对模板（?timeshift= / ?utc=）追加到正片 URL 后：
+        # 仅当【同名频道】在该源清单里本来就自带 catchup 才追加。
+        # 作者按频道决定给不给回看（睛彩/咪视界系列故意不给），
+        # 若清单里一条自带 catchup 都没有，则退回按 host 白名单判断。
+        cu_names = info["cu_names"]
+        if cu_names:
+            if (e.name or "").strip() not in cu_names:
+                return ""
+        else:
+            hosts = info["hosts"]
+            if hosts and _origin_host(e.url) not in hosts:
+                return ""
+    typ = cc.get("type", "append")
+    src = cc.get("source", "?timeshift=${offset}")
+    days = cc.get("days", 7)
+    out = f' catchup="{typ}" catchup-source="{src}"'
+    if days:
+        out += f' catchup-days="{days}"'
+    return out
+
+
+def _write_m3u(path: Path, entries: List[Entry], cfg: dict = None) -> None:
+    """
+    输出 live.m3u：
+      · tvg-id 按 EPG 反查（修"央视没节目单"）
+      · 只给时移源加 catchup，其余源 URL 保持原样
+      · 不输出 _info（保持 0 残留）
+    """
+    cfg = cfg or {}
+    epg_map = None
+    if (cfg.get("epg", {}) or {}).get("enabled", True):
+        try:
+            import m3u_fix
+            epg_map = m3u_fix.load_epg_map()
+        except Exception as ex:
+            log.warning(f"⚠️ EPG 映射加载失败，tvg-id 保持原值：{ex}")
+
+    def _tvg_id(e: Entry) -> str:
+        if not epg_map:
+            return e.tvg_id
+        try:
+            import m3u_fix
+            return m3u_fix.epg_id(e.name, e.tvg_id)
+        except Exception:
+            return e.tvg_id
+
+    lines = ["#EXTM3U url-tracker-radar=\"useless\"", ""]
+    n_epg = 0
+    n_cu_native = 0
+    n_cu_added = 0
+    seen_tvg: set = set()
+
+    for e in entries:
+        attrs = []
+        tid = _tvg_id(e)
+        if tid:
+            if epg_map and tid != e.tvg_id:
+                n_epg += 1
+            seen_tvg.add(tid)
+            attrs.append(f'tvg-id="{_esc(tid)}"')
+        if e.name:
+            attrs.append(f'tvg-name="{_esc(e.name)}"')
+        if e.logo:
+            attrs.append(f'tvg-logo="{_esc(e.logo)}"')
+        if e.group:
+            attrs.append(f'group-title="{_esc(e.group)}"')
+        attr_str = " ".join(attrs)
+
+        cu = _catchup_attrs(e, cfg)
+        if cu:
+            if e.catchup:
+                n_cu_native += 1
+            else:
+                n_cu_added += 1
+
+        lines.append(f"#EXTINF:-1 {attr_str}{cu},{_esc(e.name)}")
+        lines.append(e.url)
+
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    if epg_map:
+        log.info(f"📺 tvg-id 按 EPG 修正：{n_epg} 条（唯一 id {len(seen_tvg)} 个）")
+    if n_cu_native or n_cu_added:
+        log.info(f"⏪ 回看线路：源自带 {n_cu_native} 条 / 追加 {n_cu_added} 条")
+
 
 def _write_txt(path: Path, entries: List[Entry]) -> None:
     lines: List[str] = []
