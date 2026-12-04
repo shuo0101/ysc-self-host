@@ -1,6 +1,10 @@
 name: 每日 EPG 同步
 
 "on":
+
+permissions:
+contents: write
+
 jobs:
   sync:
     runs-on: ubuntu-latest
