@@ -13,13 +13,19 @@ import glob
 # ---------------------------------------------------------------- EPG 映射
 
 _EPG_MAP = None
+_EPG_FILE = None
 
 
 def _parse_epg_channels(path):
     """从 XMLTV 抽出 {display-name: channel id}，一个 id 多个 name 都登记"""
     out = {}
+    import gzip
     try:
-        txt = open(path, encoding='utf-8', errors='ignore').read()
+        if str(path).endswith('.gz'):
+            with gzip.open(path, 'rt', encoding='utf-8', errors='ignore') as fh:
+                txt = fh.read()
+        else:
+            txt = open(path, encoding='utf-8', errors='ignore').read()
     except Exception:
         return out
     # <channel id="134"><display-name lang="zh">山东生活</display-name></channel>
@@ -54,14 +60,18 @@ def _parse_epg_channels_str(txt):
     return out
 
 
-def load_epg_map():
+def load_epg_map(copy_to: str = None):
     """
     扫描本地 EPG 建立 频道名 -> channel id 映射，进程内只做一次。
     支持 .xml 与 .xml.gz；先扫到的目录优先，不被后面覆盖。
+
+    copy_to: 可选缓存目录。命中的第一份 EPG 会原样复制一份到该目录
+             （已存在且大小相同则跳过），让 epg_cache 里始终留有一份副本。
+     传 copy_to 时返回 (映射, 命中路径或None)；不传时只返回映射（旧行为）。
     """
-    global _EPG_MAP
+    global _EPG_MAP, _EPG_FILE
     if _EPG_MAP is not None:
-        return _EPG_MAP
+        return (_EPG_MAP, _EPG_FILE) if copy_to is not None else _EPG_MAP
     import gzip
     pats = ('epg/*.xml', 'epg/*.xml.gz',
             'data/*.xml', 'data/*.xml.gz',
@@ -69,6 +79,7 @@ def load_epg_map():
             '*.xml', '*.xml.gz')
     seen = set()
     m = {}
+    hit = None
     for pat in pats:
         for f in sorted(glob.glob(pat)):
             if f in seen:
@@ -86,9 +97,27 @@ def load_epg_map():
             for k, v in got.items():
                 m.setdefault(k, v)
             print(f'[epg] {f}: {len(got)} 条')
+            if hit is None:
+                hit = f
     _EPG_MAP = m
-    print(f'[epg] 合计 {len(m)} 条频道映射')
-    return m
+    _EPG_FILE = hit
+    if hit:
+        print(f'[epg] 使用本地节目单：{hit}（合计 {len(m)} 条频道映射）')
+        if copy_to:
+            try:
+                os.makedirs(copy_to, exist_ok=True)
+                dst = os.path.join(copy_to, os.path.basename(hit))
+                if os.path.exists(dst) and os.path.getsize(dst) == os.path.getsize(hit):
+                    print(f'[epg] 缓存已存在且一致，跳过：{dst}')
+                else:
+                    import shutil
+                    shutil.copyfile(hit, dst)
+                    print(f'[epg] 已复制一份到缓存：{dst}')
+            except Exception as ex:
+                print(f'[epg] 复制到缓存失败（不影响后续）：{ex}')
+    else:
+        print('[epg] 未找到本地节目单')
+    return (m, hit) if copy_to is not None else m
 
 
 # 央视简称 -> EPG display-name 的真实写法（按你 EPG 实际内容补齐）
@@ -100,6 +129,26 @@ EPG_ALIAS = {
     'CCTV12': 'CCTV-12', 'CCTV13': 'CCTV-13', 'CCTV14': 'CCTV-14',
     'CCTV15': 'CCTV-15', 'CCTV16': 'CCTV-16', 'CCTV17': 'CCTV-17',
 }
+
+
+def load_alias_file(path='epg-alias.json'):
+    """载入外部别名表 {"青岛源频道名": "EPG里的频道名"}，合并进 EPG_ALIAS"""
+    if not os.path.exists(path):
+        return 0
+    try:
+        import json
+        data = json.load(open(path, encoding='utf-8'))
+    except Exception as ex:
+        print(f'[epg] 别名表 {path} 读取失败：{ex}')
+        return 0
+    n = 0
+    for k, v in (data or {}).items():
+        if k and v and k not in EPG_ALIAS:
+            EPG_ALIAS[k] = v
+            n += 1
+    if n:
+        print(f'[epg] 载入别名表 {path}：{n} 条')
+    return n
 
 
 def _norm(s):

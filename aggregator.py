@@ -2641,6 +2641,82 @@ def _catchup_attrs(e: "Entry", cfg: dict) -> str:
     return out
 
 
+def _download_epg(epg_cfg: dict, cache_dir: str):
+    """
+    本地没有 EPG 时，按 epg.primary + epg.backups 依次下载。
+    · .gz 先存成 <名>.gz，再解压成同名 .xml（解压失败也保留原始 gz）
+    · 文件同时留在 cache_dir，下一轮直接命中本地，不重复下载
+    返回落盘后的本地路径；全部失败返回 None。
+    """
+    import gzip
+    import shutil
+    from urllib.request import Request, urlopen
+    urls = [u for u in ([epg_cfg.get("primary")] + list(epg_cfg.get("backups") or [])) if u]
+    if not urls:
+        log.info("📺 未配置 epg.primary，跳过 EPG 下载")
+        return None
+    timeout = int(epg_cfg.get("timeout", 90))
+    os.makedirs(cache_dir, exist_ok=True)
+    last = ""
+    for u in urls:
+        log.info(f"📥 下载 EPG：{u}")
+        raw = b""
+        try:
+            req = Request(u, headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                              "AppleWebKit/537.36 (KHTML, like Gecko) "
+                              "Chrome/124.0 Safari/537.36"})
+            resp = urlopen(req, timeout=timeout)
+            while True:
+                chunk = resp.read(65536)
+                if not chunk:
+                    break
+                raw += chunk
+        except Exception as ex:
+            last = f"{type(ex).__name__}: {ex}"
+            log.warning(f"   ✗ {last}")
+            continue
+        if not raw:
+            last = "空响应"
+            log.warning("   ✗ 空响应，换下一个")
+            continue
+        base = os.path.basename(u.split("?")[0]) or "epg.xml"
+        if not base.endswith(".xml") and not base.endswith(".gz"):
+            base += ".xml"
+        try:
+            if base.endswith(".gz") or raw[:4].lower() == b"\x1f\x8b":
+                gz_path = os.path.join(cache_dir, base)
+                with open(gz_path, "wb") as fh:
+                    fh.write(raw)
+                text_path = os.path.join(cache_dir, base[:-3])
+                try:
+                    with gzip.GzipFile(gz_path, "rb") as zf, open(text_path, "wb") as out:
+                        shutil.copyfileobj(zf, out)
+                except Exception as ex:
+                    log.warning(f"   ↻ 解压失败（保留原始 gz）：{ex}")
+                    text_path = gz_path
+            else:
+                text_path = os.path.join(cache_dir, base)
+                with open(text_path, "wb") as fh:
+                    fh.write(raw)
+            with open(text_path, encoding="utf-8", errors="ignore") as fh:
+                txt = fh.read()
+            n_ch = len(re.findall(r"<channel\b", txt))
+            n_pr = len(re.findall(r"<programme\b", txt))
+            if n_pr < 20:
+                last = f"只有 {n_pr} 条节目，视为无效"
+                log.warning(f"   ✗ {last}，换下一个")
+                continue
+            log.info(f"   ✅ {text_path}：{n_ch} 频道 / {n_pr} 条节目"
+                     f"（{len(raw) // 1024} KB）")
+            return text_path
+        except Exception as ex:
+            last = f"{type(ex).__name__}: {ex}"
+            log.warning(f"   ✗ 落盘失败：{last}")
+    log.warning(f"⚠️ EPG 全部下载失败（{last}），tvg-id 保持原值")
+    return None
+
+
 def _write_m3u(path: Path, entries: List[Entry], cfg: dict = None) -> None:
     """
     输出 live.m3u：
@@ -2650,10 +2726,17 @@ def _write_m3u(path: Path, entries: List[Entry], cfg: dict = None) -> None:
     """
     cfg = cfg or {}
     epg_map = None
-    if (cfg.get("epg", {}) or {}).get("enabled", True):
+    epg_cfg = cfg.get("epg", {}) or {}
+    if epg_cfg.get("enabled", True):
         try:
             import m3u_fix
-            epg_map = m3u_fix.load_epg_map()
+            m3u_fix.load_alias_file()          # epg-alias.json（存在才生效）
+            cache_dir = epg_cfg.get("cache_dir", "epg_cache")
+            epg_map, _epg_file = m3u_fix.load_epg_map(copy_to=cache_dir)
+            if not epg_map:
+                # 本地没有任何节目单 → 按 epg.primary / epg.backups 下载
+                if _download_epg(epg_cfg, cache_dir):
+                    epg_map = m3u_fix.load_epg_map(copy_to=cache_dir)[0]
         except Exception as ex:
             log.warning(f"⚠️ EPG 映射加载失败，tvg-id 保持原值：{ex}")
 

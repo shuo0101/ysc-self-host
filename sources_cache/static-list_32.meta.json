@@ -1,9 +1,9 @@
 {
  "name": "static-list#32",
- "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
- "bytes": 396412,
- "cached_at": "2026-12-02T11:22:57",
+ "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
+ "bytes": 851,
+ "cached_at": "2026-12-04T08:42:33",
  "status": 200,
- "elapsed": 0.68,
- "entries": 1619
+ "elapsed": 0.18,
+ "entries": 0
 }
