@@ -102,6 +102,7 @@ class Entry:
     catchup: str = ""            # 源清单自带的 catchup 模式（如 default / append）
     catchup_source: str = ""     # 源清单自带的 catchup-source（回看 URL 模板）
     origin_src: str = ""         # 来自哪个源清单（urls_catchup 命中判断用）
+    priority_source: bool = False  # 优先源线路：全量探测 + 不受配额限制 + 排最前
     meta: dict = field(default_factory=dict)
     raw_line: str = ""
 
@@ -463,6 +464,9 @@ def build_sources(cfg: dict) -> List[dict]:
         if not url or url in seen:
             return
         seen.add(url)
+        # 命中优先源关键词（live.priority_probe）→ 打 priority-probe 标签
+        if "priority-probe" not in (item.get("tags") or []) and _is_priority_src(item):
+            item.setdefault("tags", []).append("priority-probe")
         out.append(item)
 
     # 原有顶层 sources（含 type=vod）原样保留
@@ -485,18 +489,60 @@ def build_sources(cfg: dict) -> List[dict]:
         ("urls_zsdc", "zsdc", {}),
         ("urls_custom", "custom", {}),
         # 时移/回看源：单独分组，只有这些源会被打 catchup 标记
-        ("urls_catchup", "catchup", {"tags": ["catchup"]}),
+        ("urls_catchup", "catchup", {"tags": ["catchup", "priority-probe"]}),
     ]
     for key, label, extra in groups:
+        # 只有 urls_catchup 分组里的源可成为"优先全量探测源"，
+        # 避免 local_dir 扫描出的同名本地文件被重复全量探测
+        grp_tags = list(extra.get("tags", []))
+        if "priority-probe" in grp_tags:
+            grp_tags = [t for t in grp_tags if t != "priority-probe"]
         for u in (live_cfg.get(key, []) or []):
+            # 支持两种写法：
+            #   1) 字符串：        "https://.../x.m3u"
+            #   2) 对象（带 fallback）：{name: "...", url: "...", fallbacks: [...]}
+            if isinstance(u, dict):
+                url = (u.get("url") or "").strip()
+                if not url:
+                    continue
+                item = {
+                    "type": u.get("type", "live"),
+                    "name": u.get("name") or f"{label}#{len(out) + 1}",
+                    "url": url,
+                    "source_type": u.get("source_type", "network"),
+                    "fallbacks": list(u.get("fallbacks", []) or []),
+                }
+                item.update(extra)
+                item["tags"] = list(grp_tags)
+                for k in ("ephemeral", "enabled", "group"):
+                    if k in u:
+                        if k == "tags":
+                            item["tags"] = list(dict.fromkeys(
+                                (item.get("tags") or []) + list(u["tags"] or [])))
+                        else:
+                            item[k] = u[k]
+                add(item)
+                continue
             if not isinstance(u, str) or not u.strip():
                 continue
+            u = u.strip()
             item = {
                 "type": "live", "name": f"{label}#{len(out) + 1}",
-                "url": u.strip(), "source_type": "network",
+                "url": u, "source_type": "network",
                 "fallbacks": [],
             }
             item.update(extra)
+            item["tags"] = list(grp_tags)
+            # 写成相对/绝对本地路径的项 → 自动按本地文件源处理，避免当 URL 抓取失败
+            if not re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", u) and (
+                    u.startswith("/") or re.match(r"^[A-Za-z]:[\\/]", u)
+                    or ("/" in u and not u.endswith("/") and " " not in u)):
+                fp = Path(u)
+                if not fp.is_absolute():
+                    fp = base / u
+                if fp.is_file():
+                    item.update({"url": str(fp), "source_type": "local",
+                                 "name": f"local/{fp.name}"})
             add(item)
 
     # 本地目录扫描
@@ -539,6 +585,33 @@ def build_sources(cfg: dict) -> List[dict]:
 
 
 _LAST_CACHE_STATS: dict = {}     # 最近一次 discover_live 的缓存统计（供报告使用）
+
+
+def _is_priority_src(src: dict) -> bool:
+    """该源是否被标记为「优先全量探测源」。
+
+    两种命中方式（满足其一即可）：
+      1. src 的 tags 里含 'priority-probe'（由 build_sources 依据
+         live.priority_probe 关键词自动打上，或在 sources 定义里手写）
+      2. src 名 / URL 命中 live.priority_probe 关键词
+    命中的源：其所有线路不受候选池上限、画质配额、单源上限、12 路硬顶限制，
+    全部探测，存活即保留，并排在所属频道的最前面。
+    """
+    if not isinstance(src, dict):
+        return False
+    if "priority-probe" in (src.get("tags") or []):
+        return True
+    if src.get("priority_probe") is True:
+        return True
+    kws = (_PRIORITY_PROBE_CFG or [])
+    if not kws:
+        return False
+    hay = f"{src.get('name', '')} {src.get('url', '')}".lower()
+    return any(kw and kw.lower() in hay for kw in kws)
+
+
+# 由 load_config 注入：live.priority_probe 关键词列表
+_PRIORITY_PROBE_CFG: list = []
 
 
 def _fetch_one_source(src: dict, cfg: dict, timeout: int,
@@ -916,6 +989,7 @@ def _parse_m3u(text: str, src: dict) -> List[Entry]:
                     catchup=cur["attrs"].get("catchup", "") or "",
                     catchup_source=cur["attrs"].get("catchup-source", "") or "",
                     origin_src=src.get("name", "") or "",
+                    priority_source=bool(_is_priority_src(src)),
                 ))
             cur = None
     return out
@@ -966,6 +1040,7 @@ def _parse_txt_live(text: str, src: dict) -> List[Entry]:
             quality=quality, source=src.get("name", ""),
             source_type=src.get("source_type", "network"),
             origin_src=src.get("name", "") or "",
+            priority_source=bool(_is_priority_src(src)),
         ))
     return out
 
@@ -1012,18 +1087,25 @@ def _dedup_entries(entries: List[Entry],
     """
     if not enabled:
         return entries, {"removed": 0, "kept": len(entries)}
-    seen: set = set()
+    seen: dict = {}          # url -> 下标（uniq 中的位置）
     uniq: List[Entry] = []
+    upgraded = 0
     for e in entries:
         key = e.url.strip()
         if not key:
             continue
-        if key in seen:
+        i = seen.get(key)
+        if i is None:
+            seen[key] = len(uniq)
+            uniq.append(e)
             continue
-        seen.add(key)
-        uniq.append(e)
+        # 同一 URL：优先保留自带 catchup（回看）的那条
+        if bool(e.catchup) and not uniq[i].catchup:
+            uniq[i] = e
+            upgraded += 1
     removed = len(entries) - len(uniq)
-    log.info(f"🔁 全局 URL 去重：{len(entries)} → {len(uniq)}（去除 {removed} 条重复）")
+    log.info(f"🔁 全局 URL 去重：{len(entries)} → {len(uniq)}"
+             f"（去除 {removed} 条重复，其中 {upgraded} 条改为保留带 catchup 的）")
     return uniq, {"removed": removed, "kept": len(uniq)}
 
 
@@ -1168,6 +1250,31 @@ def channel_key(raw: str) -> str:
     s = _RATE_RE.sub(" ", s)
     if not s.strip():
         return ""
+    # ── 卫视/央视 带 4K/8K/HD/高清 等画质档 → 独立频道，不合并 ──
+    # 必须在画质词被下方 mask 剥离【之前】用原始串判定。
+    _tier = None
+    _tqm = re.match(
+        r"((?:[\u4e00-\u9fff]{2,5}卫视)|(?:CCTV[\s\-–—_·]*[0-9＋+]*)|(?:卫视))"
+        r"[\s\-–—_·]*([0-9]+[Kk]|[A-Za-z]?HD|高清|超清|蓝光|原画|标清)"
+        r"(?:[\s\-–—_·]*(?:画质))?", s, re.I)
+    if _tqm:
+        _suf = _tqm.group(2)
+        if re.fullmatch(r"[0-9]+[Kk]", _suf):
+            _tier = _suf.upper()
+        elif _suf.lower() in ("hd", "fhd"):
+            _tier = "HD"
+        elif _suf.lower() == "sd":
+            _tier = "SD"
+        else:
+            _tier = _suf
+        _base = re.sub(r"[\s\-–—_·]", "", _tqm.group(1)).lower()
+        return _base + "/tier/" + _tier
+    _tq2 = re.match(r"^((?:[\u4e00-\u9fff]{2,5}卫视)|(?:CCTV[\s\-–—_·]*[0-9＋+]*)|(?:卫视))"
+                    r"[\s\-–—_·]*([0-9]{3,4}[PpIi]|[0-9]+[Mm](?=[0-9]{3,4}))", s, re.I)
+    if _tq2:
+        _q = _quality_from_text(_tq2.group(2))
+        if _q in ("8K", "4K"):
+            return re.sub(r"[\s\-–—_·]", "", _tq2.group(1)).lower() + "/tier/" + _q
     mask = bytearray(len(s))
     for a, b in spans:
         lo, hi = a, min(b, len(s))
@@ -1195,7 +1302,10 @@ def channel_key(raw: str) -> str:
         for i in range(lo, hi):
             mask[i] = 1
     body = "".join(c for i, c in enumerate(s) if not mask[i])
-
+    # 卫视/央视 带 4K/8K/高清 等画质 → 独立频道，不合并。
+    # 必须在画质词被 mask 剥离【之前】用原始串 s 判定，且剥离后不能再把
+    # 该画质后缀合并回普通台（否则 m2 / segs[0].endswith("卫视") 分支会把
+    # 湖南卫视4K 并回湖南卫视）。
     # 3) body 拆成 head(字母/中文) + 序号 + 尾缀
     #    序号只取纯数字与「＋/+」（画质词已在前面剥离，这里不能再吞掉）
     head_parts: List[str] = []
@@ -1215,6 +1325,11 @@ def channel_key(raw: str) -> str:
     if m:
         head_parts = [m.group(1).lower()]
         num = _norm_num(m.group(2))
+        # 「卫视」后跟中文说明（高清/线路1/备用）→ 归一为裸 ws，同台合并
+        if not num and m.group(2) and re.search(r"[\u4e00-\u9fff]", m.group(2)):
+            rest = re.sub(r"线路.*$", "", rest).strip()
+            if not rest:
+                return "ws"
     else:
         # 通用：字母/中文 + 末尾数字[＋+]序号
         m = re.match(r"^([A-Za-z\u4e00-\u9fff]+?)([0-9＋+][0-9＋+]*)"
@@ -1225,11 +1340,20 @@ def channel_key(raw: str) -> str:
             # 把 head 再拆成"中文名 + 末尾英文后缀"（如 芒果tv → 芒果 / tv）
             m2 = re.match(r"^([\u4e00-\u9fff]+)([A-Za-z]+)$", head)
             if m2:
+                # XX卫视 + 画质/码率/线路后缀（湖南卫视4K）→ 合并为同一频道
+                if m2.group(1).endswith("卫视"):
+                    # 4K/HD/高清等已在 _tier 分支返回；这里只剩 线路N / 备用 /
+                    # 高清版 之类噪声后缀 → 并入裸卫视台
+                    return m2.group(1)
                 head_parts = [m2.group(1), m2.group(2).lower()]
             else:
                 # 纯中文 / 纯英文
                 if re.search(r"[\u4e00-\u9fff]", head):
-                    head_parts = list(re.findall(r"[\u4e00-\u9fff]+", head))
+                    segs = re.findall(r"[\u4e00-\u9fff]+", head)
+                    if segs and segs[0].endswith("卫视"):
+                        # 同上：画质档已在 _tier 分支处理，这里只处理噪声后缀
+                        return segs[0]
+                    head_parts = segs
                 else:
                     head_parts = [head.lower()]
         else:
@@ -1241,11 +1365,24 @@ def channel_key(raw: str) -> str:
             else:
                 # 没有序号，整个 body 就是名称
                 if re.search(r"[\u4e00-\u9fff]", body):
-                    head_parts = list(re.findall(r"[\u4e00-\u9fff]+", body))
+                    segs = re.findall(r"[\u4e00-\u9fff]+", body)
+                    # 央视中文写法：中央一台 / 央视一套 / 中央教育台 → 央视频道
+                    if segs and segs[0] in ("中央", "央视") or (
+                            segs and segs[0].startswith("中央") and "台" in segs[0]):
+                        return "cctv/cn#" + "".join(segs[1:])
+                    # 「XX卫视」后跟中文后缀（湖南卫视高清）→ 合并为同一频道
+                    if segs and segs[0].endswith("卫视"):
+                        # 同上：画质档已在 _tier 分支处理，这里只处理噪声后缀
+                        return segs[0]
+                    head_parts = segs
                 elif re.search(r"[A-Za-z]", body):
                     head_parts = [body.lower()]
                 else:
                     return ""
+
+    # CGTN / CRI / CNR 是央视对外频道：并入央视键，使同台各线路合并
+    if head_parts and len(head_parts) == 1 and head_parts[0] in ("cgtn", "cri", "cnr"):
+        return "cctv/" + head_parts[0] + (f"/n{num}" if num else "")
 
     if not head_parts and not num:
         return ""
@@ -1442,6 +1579,110 @@ def _channel_keywords(s: str) -> set:
 # ═════════════════════════════════════════════════════════════
 #  阶段一：抓取 + 整理 + 去重
 # ═════════════════════════════════════════════════════════════
+
+# ═════════════════════════════════════════════════════════════
+#  输出分组归属
+#    · 央视（CCTV / CGTN / 央视频道…）→ 统一「央视频道」
+#    · 卫视（XX卫视 / 卫视N）        → 统一「卫视频道」
+#    · 其余                          → 沿用源清单里的 group-title；
+#                                      源没给分组时按频道名兜底归类
+# ═════════════════════════════════════════════════════════════
+
+GROUP_CCTV = "央视频道"
+GROUP_WS = "卫视频道"
+GROUP_OTHER = "其他频道"
+
+# 央视台的识别特征：channel_key 前缀
+_CCTV_PREFIXES = ("cctv", "cgtn", "cri", "cnr", "cctv+")
+
+# 源里五花八门的央视 / 卫视分组名，统一收敛
+_CCTV_GROUP_WORDS = ("央视", "中央", "cctv", "cgtn")
+_WS_GROUP_WORDS = ("卫视",)
+
+
+def _is_cctv_key(key: str) -> bool:
+    """按归一化频道键判断是否为央视系频道（CCTV / CGTN / CRI / CNR）"""
+    if not key:
+        return False
+    head = key.split("/")[0]
+    if head in _CCTV_PREFIXES:
+        return True
+    # 形如 央视一套 / 中央一台：键未被前缀规则识别时，名字里带「央视/中央」
+    return False
+
+
+def _is_ws_name(name: str) -> bool:
+    """是否为卫视频道：XX卫视 / 卫视N（凤凰卫视、星空卫视等港澳台台也算）"""
+    s = re.sub(r"\s+", "", name or "")
+    if not s:
+        return False
+    if "卫视" in s:
+        # 排除「卫视频道」这类纯分组字样被当频道名
+        return s.replace("卫视", "").strip() != ""
+    return False
+
+
+def channel_group(e: "Entry", key: str = "") -> str:
+    """决定单条线路的最终输出分组"""
+    key = key or e.meta.get("key", "") or channel_key(e.name)
+    name = (e.name or "").strip()
+    # 归一化键落在央视 / 卫视命名空间 → 直接归组（覆盖各种命名写法）
+    if key.startswith("cctv/") or key.startswith("cctv#") or key.startswith("cgtn")             or key.startswith("cetv") or key.startswith("eetv"):
+        return GROUP_CCTV
+    # 广播频率单列一组，避免和电视频道混在一起
+    if re.search(r"(广播|电台|FM|AM)", name):
+        return "广播频率"
+    if key == "ws" or key.startswith("ws/"):
+        return GROUP_WS
+    if _is_cctv_key(key) or _looks_cctv_name(name):
+        return GROUP_CCTV
+    if _is_ws_name(name) or _is_ws_group(e.group):
+        return GROUP_WS
+    g = (e.group or "").strip()
+    if g:
+        return g
+    # 源没给分组：按常见台名兜底，避免全掉进「其他」
+    if re.search(r"(新闻综合|公共频道|影视频道|都市频道|生活频道|少儿|购物|"
+                 r"文旅|经济|交通|法治|农村|科教)", name):
+        return "地方频道"
+    return GROUP_OTHER
+
+
+def _looks_cctv_name(name: str) -> bool:
+    s = re.sub(r"\s+", "", name or "").upper()
+    if not s:
+        return False
+    if re.match(r"^(CCTV|CGTN|CRI|CNR|EETV)([\-_ ]|(?=[0-9A-Za-z]))", s):
+        return True
+    return bool(re.search(r"(央视|中央电视台|中央电台)", name or ""))
+
+
+def _is_ws_group(g: str) -> bool:
+    """源分组名本身就是卫视类（如「卫视频道」「各省市卫视」）"""
+    s = (g or "").strip()
+    if not s:
+        return False
+    if s == "卫视":
+        return True
+    return "卫视" in s and not any(w in s for w in ("非卫视", "无卫视"))
+
+
+def group_order_index(g: str, cfg: dict = None) -> int:
+    """分组排序权重：央视 → 卫视 → 其余按源分组原顺序 → 其他频道垫底"""
+    if g == GROUP_CCTV:
+        return 0
+    if g == GROUP_WS:
+        return 1
+    if g == "广播频率":
+        return 9000
+    if g == GROUP_OTHER:
+        return 9999
+    order = ((cfg or {}).get("live", {}) or {}).get("group_order") or []
+    try:
+        return 10 + order.index(g)
+    except ValueError:
+        return 5000
+
 
 def _entry_source_rank(e: Entry, cfg: dict = None) -> int:
     """源优先级：static > local > network，国内源再加分（国内源先测）"""
@@ -1790,6 +2031,29 @@ def per_source_cap(cfg: dict) -> int:
     return max(1, sum(quota.values()) or 1)
 
 
+def _cu_first(lst: List[Entry]) -> List[Entry]:
+    """同一来源（同源清单 + 同源分组槽位）内部重排：自带 catchup（回看）的线路
+    提到本源区段最前，其余保持原顺序。
+    · 只在本源内部挪动，不跨源 —— 优先源（青岛单播）仍整体排在各频道最前
+    · 频道内各源之间的先后顺序、非优先源的精选配额都不受影响"""
+    pos: Dict[Tuple[str, int], int] = {}
+    for i, e in enumerate(lst):
+        pos.setdefault((e.origin_src or "", e.meta.get("slot", 0)), i)
+    groups: Dict[Tuple[str, int], List[Entry]] = defaultdict(list)
+    for i, e in enumerate(lst):
+        k = (e.origin_src or "", e.meta.get("slot", 0))
+        groups[k].append(e)
+    out = list(lst)
+    for k, g in groups.items():
+        cu = [e for e in g if e.catchup]
+        if not cu or len(cu) == len(g):
+            continue
+        rest = [e for e in g if not e.catchup]
+        start = pos[k]
+        out[start:start + len(g)] = cu + rest
+    return out
+
+
 def _select_candidates(entries: List[Entry], quality: str,
                        qmin: int, qmax: int) -> List[Entry]:
     """按画质偏好取候选：目标画质优先，兼顾其它清晰度兜底"""
@@ -1801,13 +2065,15 @@ def _select_candidates(entries: List[Entry], quality: str,
         pool += [e for e in entries if e.quality == "HD"]
     pool += [e for e in entries if e.quality == "SD"]
     # 保序去重
-    seen: set = set()
+    seen: dict = {}
     uniq: List[Entry] = []
     for e in pool:
-        if e.url in seen:
-            continue
-        seen.add(e.url)
-        uniq.append(e)
+        i = seen.get(e.url)
+        if i is None:
+            seen[e.url] = len(uniq)
+            uniq.append(e)
+        elif bool(e.catchup) and not uniq[i].catchup:
+            uniq[i] = e
     target_cnt = sum(1 for e in entries if e.quality == quality)
     want = max(qmin, min(qmax, target_cnt * 2 + 5))
     return uniq[:want]
@@ -1971,17 +2237,44 @@ def aggregate_live(cfg: dict) -> dict:
 
     all_candidates: List[str] = []
     channel_plan: List[Tuple[str, str, List[Entry]]] = []
+    prio_url_set: set = set()          # 优先源线路 URL 集合（全量探测、不受配额限制）
+    prio_line_cnt = 0
     for key, ents in channels.items():
-        quality = ents[0].quality or "HD"
-        cands = _select_candidates(ents, quality, qmin, qmax)
-        cands = _domestic_first(cands)
-        # 串线路过滤
         anchor_name = canonical_channel_name(ents, key)
-        clean = [e for e in cands if not is_likely_cross_wire(e, anchor_name)]
-        if len(clean) != len(cands):
-            log.debug(f"   {anchor_name} 剔除 {len(cands)-len(clean)} 条疑似串线路")
+        # ── 优先源（如青岛单播）线路：全量送入探测，不受候选池上限限制 ──
+        prio = [e for e in ents
+                if e.priority_source and not is_likely_cross_wire(e, anchor_name)]
+        prio = _domestic_first(prio)
+        # ── 其余线路：沿用原逻辑（候选池 qmin~qmax + 串线路过滤）──
+        rest = [e for e in ents if not e.priority_source]
+        quality = ents[0].quality or "HD"
+        cands = _select_candidates(rest, quality, qmin, qmax)
+        cands = _domestic_first(cands)
+        clean_rest = [e for e in cands if not is_likely_cross_wire(e, anchor_name)]
+        if len(clean_rest) != len(cands):
+            log.debug(f"   {anchor_name} 剔除 {len(cands)-len(clean_rest)} 条疑似串线路")
+        # 优先源线路排在该频道最前面，其余接后
+        clean = _cu_first(prio) + clean_rest
+        # 保序去重（同一 URL 既在优先源又在其它源时，只保留优先源那份）
+        seen_u: dict = {}
+        deduped: List[Entry] = []
+        for e in clean:
+            i = seen_u.get(e.url)
+            if i is None:
+                seen_u[e.url] = len(deduped)
+                deduped.append(e)
+            elif bool(e.catchup) and not deduped[i].catchup:
+                deduped[i] = e      # 同 URL 用带 catchup 的替换
+        clean = deduped
+        for e in prio:
+            prio_url_set.add(e.url)
+        prio_line_cnt += len(prio)
         channel_plan.append((key, anchor_name, clean))
         all_candidates.extend(e.url for e in clean)
+
+    if prio_url_set:
+        log.info(f"⭐ 优先源线路：{prio_line_cnt} 条（全量探测，不受候选池/配额限制，"
+                 f"排各频道最前）")
 
     # ── 探测结果缓存：TTL 内且历史稳定的线路直接复用，省掉大量重复请求 ──
     pcfg = cfg.get("probe", {}) or {}
@@ -2035,20 +2328,38 @@ def aggregate_live(cfg: dict) -> dict:
     fail_channels: List[str] = []
     quota = _quota_map(cfg)
     cap_src = per_source_cap(cfg)
+    prio_kept_total = 0
     for key, cname, cands in channel_plan:
         if not cands:
             fail_channels.append(cname)
             continue
-        # 存活线路按来源分组
+        # 存活线路按来源分组（优先源线路单独拎出来）
         by_src: Dict[str, List[Entry]] = defaultdict(list)
+        prio_alive: List[Entry] = []
         for e in cands:
             r = results.get(e.url)
             if r and r.ok:
                 e.meta["elapsed"] = r.elapsed
                 e.meta["status"] = r.status
-                by_src[e.source].append(e)
+                if e.url in prio_url_set:
+                    prio_alive.append(e)
+                else:
+                    by_src[e.source].append(e)
+        # 优先源存活线路：能用就全保留，排最前（画质高→响应快）
+        prio_alive.sort(key=lambda e: (-_entry_quality_rank(e),
+                                       e.meta.get("elapsed", 999)))
+        picked: List[Entry] = []
+        for e in prio_alive:
+            picked.append(e.clone())
+            quality_cnt[e.quality or "未知"] += 1
+        prio_kept_total += len(prio_alive)
+
         if not by_src:
-            fail_channels.append(cname)
+            # 只有优先源线路（或全军覆没）
+            if picked:
+                live_out.extend(picked)
+            else:
+                fail_channels.append(cname)
             continue
 
         # 源优先级：静态/国内源在前；源内按画质高→响应快排序
@@ -2061,9 +2372,37 @@ def aggregate_live(cfg: dict) -> dict:
                                           e.meta.get("elapsed", 999)))
 
         # 按画质档名额填充：先 4K(2160) → 再 1080p → 再 720p
-        keep = keep_limit(cfg, [e.quality or "" for e in cands])
-        picked: List[Entry] = []
+        # 注意：配额只约束【非优先源】线路；优先源已全量放进 picked，不占配额、不设上限。
+        # keep 上限 = 优先源已选数 + 常规配额，保证优先源线路不被截断。
+        n_prio = len(picked)
+        keep = n_prio + keep_limit(cfg, [e.quality or "" for e in cands])
         used_src: Dict[str, int] = defaultdict(int)
+
+        def _cnt_nonprio(q: str) -> int:
+            """已选里的非优先源线路按画质计数（优先源不占名额）"""
+            return sum(1 for p in picked
+                       if p.url not in prio_url_set and (p.quality or "") == q)
+
+        for slot_i, s_name in enumerate(src_order):
+            for e in by_src[s_name]:
+                e.meta["slot"] = slot_i
+
+        # ── 自带 catchup（回看）的线路：插在本源区段最前，且不受单源上限 /
+        #    画质配额 / 12 路硬顶截断（与优先源一样"能用即留"）──
+        for s_name in src_order:
+            cu_extra = [e for e in by_src[s_name]
+                        if e.catchup and not any(p.url == e.url for p in picked)]
+            if not cu_extra:
+                continue
+            ins = len(picked)
+            for e in cu_extra:
+                picked.insert(ins, e.clone())
+                quality_cnt[e.quality or "未知"] += 1
+                ins += 1
+            prio_kept_total += len(cu_extra)
+            log.info(f"   ▶ {cname}：{s_name} 的 {len(cu_extra)} 条 catchup 线路"
+                     f"豁免配额，插到本源区段最前")
+
         for want_q in ("4K", "HD"):
             slot = _quota_for(quota, want_q)
             if slot <= 0:
@@ -2071,11 +2410,13 @@ def aggregate_live(cfg: dict) -> dict:
             # 每个源里只挑本档画质的线路，再按源优先级轮转取 1 条，
             # 避免高档位被单个源吃满，也避免某源本档线路靠后时被误跳过
             pool: Dict[str, List[Entry]] = {
-                s: [e for e in by_src[s] if (e.quality or "") == want_q][:cap_src]
+                # catchup 线路不计入 cap_src 名额（已豁免）
+                s: [e for e in by_src[s]
+                    if (e.quality or "") == want_q and not e.catchup][:cap_src]
                 for s in src_order
             }
             progressed = True
-            while sum(1 for p in picked if (p.quality or "") == want_q) < slot and progressed:
+            while _cnt_nonprio(want_q) < slot and progressed:
                 progressed = False
                 for src in src_order:
                     if len(picked) >= keep:
@@ -2087,9 +2428,6 @@ def aggregate_live(cfg: dict) -> dict:
                     picked.append(e.clone())
                     quality_cnt[e.quality or "未知"] += 1
                     progressed = True
-        if not picked:
-            fail_channels.append(cname)
-            continue
         # 名额没填满时用其它画质补足：仍受 keep、单源上限、
         # 以及该画质自身档位名额三重约束，避免 HD 把 4K 的名额吃掉
         if len(picked) < keep:
@@ -2100,12 +2438,20 @@ def aggregate_live(cfg: dict) -> dict:
                     q = e.quality or ""
                     if any(p.url == e.url for p in picked):
                         continue
-                    if sum(1 for p in picked if (p.quality or "") == q) >= _quota_for(quota, q):
+                    # catchup 线路已豁免插入，补齐阶段不再重复占用名额
+                    if e.catchup:
+                        continue
+                    if _cnt_nonprio(q) >= _quota_for(quota, q):
                         continue
                     picked.append(e.clone())
                     quality_cnt[q or "未知"] += 1
+        if not picked:
+            fail_channels.append(cname)
+            continue
         live_out.extend(picked[:keep])
 
+    if prio_kept_total:
+        log.info(f"⭐ 优先源存活保留：{prio_kept_total} 条（含 catchup 豁免线路，能用即留，未受配额限制）")
     log.info(f"✅ 精选完成：{len(live_out)} 条 / "
              f"{len(set(e.name for e in live_out))} 频道")
     if quality_cnt:
@@ -2115,6 +2461,27 @@ def aggregate_live(cfg: dict) -> dict:
     if fail_channels:
         log.warning(f"   ⚠ {len(fail_channels)} 个频道无存活线路："
                     f"{', '.join(fail_channels[:10])}")
+
+    # ── 分组重排：央视 → 卫视 → 源分组原顺序 → 其他频道/广播垫底 ──
+    # 同组内：优先源（青岛等）频道整体前移，其余频道按原顺序接后；
+    # 频道内：优先源线路在前，其余按配额精选接后
+    for e in live_out:
+        e.group = channel_group(e, e.meta.get("key", "") or channel_key(e.name))
+    _prio_names: set = {e.name for e in live_out if e.url in prio_url_set}
+    _grp_cnt: Dict[str, int] = defaultdict(int)
+    for e in live_out:
+        _grp_cnt[e.group] += 1
+    _ch_order: Dict[str, int] = {}
+    for _e in live_out:
+        _ch_order.setdefault(_e.name, len(_ch_order))
+    live_out.sort(key=lambda e: (group_order_index(e.group, cfg),
+                                 -_grp_cnt[e.group], e.group,
+                                 0 if e.name in _prio_names else 1,
+                                 _ch_order.get(e.name, 0)))
+    log.info("📂 输出分组：" + " / ".join(
+        f"{g}×{c}" for g, c in sorted(_grp_cnt.items(),
+                                       key=lambda kv: group_order_index(kv[0], cfg))
+    ))
 
     # ── 输出 ──
     _write_m3u(outdir / "live.m3u", live_out, cfg)
@@ -2631,6 +2998,12 @@ def load_config(path: str) -> dict:
         if k in live_cfg and k not in probe_cfg:
             probe_cfg[k] = live_cfg[k]
     cfg.setdefault("output_dir", str(live_cfg.get("output_dir") or (base / "output")))
+    # 优先全量探测源关键词：命中的源，其线路全部探测、能用即留、排各频道最前
+    global _PRIORITY_PROBE_CFG
+    pp = live_cfg.get("priority_probe", None)
+    if pp is None:
+        pp = ["SDM-Unicast-Qingdao", "SDM-Unicast-Qingdao.m3u"]
+    _PRIORITY_PROBE_CFG = list(pp) if isinstance(pp, (list, tuple)) else [str(pp)]
     if not (cfg.get("sources") or live_cfg.get("urls_static") or live_cfg.get("local_dir")):
         log.warning("⚠️ config.yaml 未发现任何直播源（live.urls_static / local_dir / sources）")
     return cfg

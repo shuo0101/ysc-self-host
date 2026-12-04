@@ -38,10 +38,26 @@ live:
   #   3) 其它任何源（urls_static / local_dir 里的普通清单）→ URL 一个字节都不动
   # 优先级：写本地文件路径最稳（离线可用，且每轮不白等超时）
   urls_catchup:
-    - "inputs/SDM-Unicast-Qingdao.m3u"   # 山东移动单播·青岛分册 314 频道（276 条自带回看）
+    # 山东移动单播·青岛分册（314 频道 / 276 条自带回看）。
+    # 写成带 fallback 的对象：gh-proxy 常被拒，依次回退到直连 raw 与 jsdelivr CDN。
+    - name: "SDM-Unicast-Qingdao"
+      url: "https://gh-proxy.com/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/SDM-Unicast/SDM-Unicast-Qingdao.m3u"
+      fallbacks:
+        - "https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/SDM-Unicast/SDM-Unicast-Qingdao.m3u"
+        - "https://cdn.jsdelivr.net/gh/sggc/SDU-IPTV-PRO@main/SDM-Unicast/SDM-Unicast-Qingdao.m3u"
+    # 本地兜底：把 SDM-Unicast-Qingdao.m3u 放进 inputs/ 目录即可，
+    # local_dir 会自动扫描加载（无需在此写相对路径，写了会被当成网络源而抓取失败）
     - "inputs/SDM-Unicast.m3u"        # 通用分册（如需可取消注释）
     - "inputs/china_mobile.m3u"       # Gitee 分册，抓到后再
-    - "https://gh-proxy.com/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/SDM-Unicast/SDM-Unicast-Qingdao.m3u"
+
+  # ── 优先全量探测源（不受频道线路数限制）──
+  # 命中的源（按分册名 / URL 关键词匹配，大小写不敏感）：
+  #   · 其全部线路都送探测，不受 probe.candidate_pool.max 限制
+  #   · 存活线路【能用就全保留】，不受 res_quotas 画质配额 / 单源上限 / 12 路硬顶约束
+  #   · 线路排在所属频道的最前面（其余源仍按原配额精选接在后面）
+  # 其余源完全沿用原有探测与精选逻辑，行为不变。
+  priority_probe:
+    - "SDM-Unicast-Qingdao"
 
   # ── 第 1 组：官方/长期静态源（无需鉴权，固定直链）──
   urls_static:
