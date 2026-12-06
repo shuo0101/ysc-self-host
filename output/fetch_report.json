@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T12:33:02.058061+00:00",
+  "generated_at": "2026-12-06T21:04:28.985983+00:00",
   "dedup": {
-    "removed": 4773,
-    "deduped": 14865
+    "removed": 4771,
+    "deduped": 14850
   },
   "sources": [
     {
@@ -11,9 +11,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.23,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -22,9 +22,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.21,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -33,9 +33,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.23,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -44,9 +44,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 296,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.21,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -55,9 +55,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.24,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -66,9 +66,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.15,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -77,9 +77,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.2,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -88,9 +88,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.16,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -99,9 +99,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 299,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.17,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "entries": 62,
       "bytes": 16967,
-      "elapsed": 0.37,
+      "elapsed": 0.31,
       "cached": false,
       "cache_age_hours": 0,
       "stale": false
@@ -137,7 +137,7 @@
       "ok": true,
       "entries": 315,
       "bytes": 62538,
-      "elapsed": 0.43,
+      "elapsed": 0.38,
       "cached": false,
       "cache_age_hours": 0,
       "stale": false
@@ -148,9 +148,9 @@
       "ok": true,
       "entries": 163,
       "bytes": 64257,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.32,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -159,9 +159,9 @@
       "ok": true,
       "entries": 1285,
       "bytes": 287240,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.53,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -170,7 +170,7 @@
       "ok": true,
       "entries": 183,
       "bytes": 22580,
-      "elapsed": 0.39,
+      "elapsed": 0.48,
       "cached": false,
       "cache_age_hours": 0,
       "stale": false
@@ -181,9 +181,9 @@
       "ok": true,
       "entries": 134,
       "bytes": 26468,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.38,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -192,9 +192,9 @@
       "ok": true,
       "entries": 141,
       "bytes": 24211,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.32,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -203,20 +203,20 @@
       "ok": true,
       "entries": 105,
       "bytes": 10101,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.33,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
       "source": "static-list#20",
       "type": "network",
       "ok": true,
-      "entries": 2029,
-      "bytes": 640042,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "entries": 2002,
+      "bytes": 631807,
+      "elapsed": 0.66,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -225,7 +225,7 @@
       "ok": true,
       "entries": 252,
       "bytes": 96814,
-      "elapsed": 0.36,
+      "elapsed": 0.14,
       "cached": false,
       "cache_age_hours": 0,
       "stale": false
@@ -246,7 +246,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.9,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -257,7 +257,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.9,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -268,7 +268,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.9,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -279,7 +279,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.9,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -290,7 +290,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.9,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -299,9 +299,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 348,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.18,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -312,7 +312,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.8,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -337,16 +337,16 @@
       "ok": true,
       "entries": 0,
       "bytes": 851,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.13,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
       "source": "static-list#33",
       "type": "network",
       "ok": false,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='live4.tdm.com.mo', port=80): Max retries exceeded with url: /ch1/_definst_/ch1.live/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='live4.tdm.com.mo', port=80) at 0x7265503bd0>, 'Connection to live4.tdm.com.mo timed out. (connect timeout=20)'))",
+      "error": "ConnectTimeout: HTTPConnectionPool(host='live4.tdm.com.mo', port=80): Max retries exceeded with url: /ch1/_definst_/ch1.live/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='live4.tdm.com.mo', port=80) at 0x716f97c050>, 'Connection to live4.tdm.com.mo timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -354,7 +354,7 @@
       "source": "static-list#34",
       "type": "network",
       "ok": false,
-      "error": "ConnectTimeout: HTTPConnectionPool(host='zhibo.hkstv.tv', port=80): Max retries exceeded with url: /livestream/mutfysrq/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='zhibo.hkstv.tv', port=80) at 0x7265503240>, 'Connection to zhibo.hkstv.tv timed out. (connect timeout=20)'))",
+      "error": "ConnectTimeout: HTTPConnectionPool(host='zhibo.hkstv.tv', port=80): Max retries exceeded with url: /livestream/mutfysrq/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='zhibo.hkstv.tv', port=80) at 0x7178c4e9c0>, 'Connection to zhibo.hkstv.tv timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -366,7 +366,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.9,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -377,7 +377,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 98.9,
+      "cache_age_hours": 107.4,
       "stale": true
     },
     {
@@ -386,9 +386,9 @@
       "ok": true,
       "entries": 1619,
       "bytes": 396412,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.27,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -415,7 +415,7 @@
       "bytes": 0,
       "elapsed": 0.0,
       "cached": true,
-      "cache_age_hours": 53.2,
+      "cache_age_hours": 61.7,
       "stale": true
     },
     {
@@ -424,9 +424,9 @@
       "ok": true,
       "entries": 159,
       "bytes": 32692,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.41,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -435,9 +435,9 @@
       "ok": true,
       "entries": 18,
       "bytes": 3785,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.32,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -452,7 +452,7 @@
       "source": "static-list#44",
       "type": "network",
       "ok": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv6.m3u (Caused by ConnectTimeoutError(<HTTPSConnection(host='live.fanmingming.com', port=443) at 0x725919ce10>, 'Connection to live.fanmingming.com timed out. (connect timeout=20)'))",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='live.fanmingming.com', port=443): Max retries exceeded with url: /tv/m3u/ipv6.m3u (Caused by ConnectTimeoutError(<HTTPSConnection(host='live.fanmingming.com', port=443) at 0x716f9a82d0>, 'Connection to live.fanmingming.com timed out. (connect timeout=20)'))",
       "entries": 0,
       "cached": false
     },
@@ -478,9 +478,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 327,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.18,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -489,9 +489,9 @@
       "ok": true,
       "entries": 0,
       "bytes": 327,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.19,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -500,9 +500,9 @@
       "ok": true,
       "entries": 155,
       "bytes": 48073,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.28,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -511,20 +511,20 @@
       "ok": true,
       "entries": 155,
       "bytes": 49373,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.27,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
       "source": "SDM-Unicast-Qingdao",
       "type": "network",
       "ok": true,
-      "entries": 314,
-      "bytes": 128404,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "entries": 324,
+      "bytes": 131861,
+      "elapsed": 0.65,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -549,9 +549,9 @@
       "ok": true,
       "entries": 314,
       "bytes": 128404,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.02,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     },
     {
@@ -560,9 +560,9 @@
       "ok": true,
       "entries": 8509,
       "bytes": 2132786,
-      "elapsed": 0.0,
-      "cached": true,
-      "cache_age_hours": 10.2,
+      "elapsed": 0.03,
+      "cached": false,
+      "cache_age_hours": 0,
       "stale": false
     }
   ]
