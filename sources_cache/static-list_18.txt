@@ -1,0 +1,424 @@
+#EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
+
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" group-title="央视",CCTV-1 综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227479/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" group-title="央视",CCTV-2 财经
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227477/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV-3 综艺" group-title="央视",CCTV-3 综艺
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227435/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4 中文国际" group-title="央视",CCTV-4 中文国际
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227373/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" group-title="央视",CCTV-5 体育
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227491/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV5Plus" tvg-name="CCTV-5+ 体育赛事" group-title="央视",CCTV-5+ 体育赛事
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227493/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" group-title="央视",CCTV-6 电影
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227431/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" group-title="央视",CCTV-7 国防军事
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227429/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" group-title="央视",CCTV-8 电视剧
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227427/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9 纪录" group-title="央视",CCTV-9 纪录
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227425/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV-10 科教" group-title="央视",CCTV-10 科教
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227375/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV-11 戏曲" group-title="央视",CCTV-11 戏曲
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227922/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV-12 社会与法" group-title="央视",CCTV-12 社会与法
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227377/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13 新闻" group-title="央视",CCTV-13 新闻
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227926/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV-14 少儿" group-title="央视",CCTV-14 少儿
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227379/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV-15 音乐" group-title="央视",CCTV-15 音乐
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227933/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV-17 农业农村" group-title="央视",CCTV-17 农业农村
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227577/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV-1" group-title="央视",CETV-1
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227339/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV-2" group-title="央视",CETV-2
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227940/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CETV4" tvg-name="CETV-4" group-title="央视",CETV-4
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228104/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN 英语" group-title="央视",CGTN 英语
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228075/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="XinyingStudent" tvg-name="中央新影-中学生" group-title="央视",中央新影-中学生
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227978/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="XinyingOldStory" tvg-name="中央新影-老故事" group-title="央视",中央新影-老故事
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227979/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ShanxiTV" tvg-name="山西卫视" group-title="卫视",山西卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227183/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="TianjinTV" tvg-name="天津卫视" group-title="卫视",天津卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227343/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LiaoningTV" tvg-name="辽宁卫视" group-title="卫视",辽宁卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227345/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HeilongjiangTV" tvg-name="黑龙江卫视" group-title="卫视",黑龙江卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227347/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ZhejiangTV" tvg-name="浙江卫视" group-title="卫视",浙江卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227351/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SoutheastTV" tvg-name="东南卫视" group-title="卫视",东南卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227353/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="JiangxiTV" tvg-name="江西卫视" group-title="卫视",江西卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227355/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GuizhouTV" tvg-name="贵州卫视" group-title="卫视",贵州卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227357/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChongqingTV" tvg-name="重庆卫视" group-title="卫视",重庆卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227359/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GuangdongTV" tvg-name="广东卫视" group-title="卫视",广东卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227361/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="AnhuiTV" tvg-name="安徽卫视" group-title="卫视",安徽卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227363/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ShandongTV" tvg-name="山东卫视" group-title="卫视",山东卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227365/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HubeiTV" tvg-name="湖北卫视" group-title="卫视",湖北卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227367/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HunanTV" tvg-name="湖南卫视" group-title="卫视",湖南卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227369/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="BeijingTV" tvg-name="北京卫视" group-title="卫视",北京卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227397/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HebeiTV" tvg-name="河北卫视" group-title="卫视",河北卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227399/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="DragonTV" tvg-name="东方卫视" group-title="卫视",东方卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227401/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanTV" tvg-name="四川卫视" group-title="卫视",四川卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227417/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ShenzhenTV" tvg-name="深圳卫视" group-title="卫视",深圳卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227419/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="JiangsuTV" tvg-name="江苏卫视" group-title="卫视",江苏卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227421/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="KangbaTV" tvg-name="康巴卫视" group-title="卫视",康巴卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227629/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HainanTV1" tvg-name="海南卫视" group-title="卫视",海南卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227917/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HainanTV2" tvg-name="海南卫视2" group-title="卫视",海南卫视2
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227944/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HainanTV3" tvg-name="海南卫视3" group-title="卫视",海南卫视3
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227946/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HainanTV4" tvg-name="海南卫视4" group-title="卫视",海南卫视4
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227947/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HainanTV5" tvg-name="海南卫视5" group-title="卫视",海南卫视5
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227958/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HainanTV6" tvg-name="海南卫视6" group-title="卫视",海南卫视6
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227139/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HenanTV" tvg-name="河南卫视" group-title="卫视",河南卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227923/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="JilinTV" tvg-name="吉林卫视" group-title="卫视",吉林卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227935/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GansuTV" tvg-name="甘肃卫视" group-title="卫视",甘肃卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227937/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="XiamenTV" tvg-name="厦门卫视" group-title="卫视",厦门卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227938/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GuangxiTV" tvg-name="广西卫视" group-title="卫视",广西卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227939/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SanshaTV" tvg-name="三沙卫视" group-title="卫视",三沙卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227943/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ShandongEduTV" tvg-name="山东教育卫视" group-title="卫视",山东教育卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227945/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="YanbianTV" tvg-name="延边卫视" group-title="卫视",延边卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227961/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="YunnanTV" tvg-name="云南卫视" group-title="卫视",云南卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227962/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="QinghaiTV" tvg-name="青海卫视" group-title="卫视",青海卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227123/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ShaanxiTV" tvg-name="陕西卫视" group-title="卫视",陕西卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228078/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="BingtuanTV" tvg-name="兵团卫视" group-title="卫视",兵团卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228119/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="NingxiaTV" tvg-name="宁夏卫视" group-title="卫视",宁夏卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228130/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="XinjiangTV" tvg-name="新疆卫视" group-title="卫视",新疆卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228134/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="AnduoTV" tvg-name="安多卫视" group-title="卫视",安多卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227121/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="TibetTV" tvg-name="西藏卫视" group-title="卫视",西藏卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228117/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="TibetTibetan" tvg-name="西藏卫视藏语" group-title="其他",西藏卫视藏语
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227129/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="InnerMongoliaTV" tvg-name="内蒙古卫视" group-title="卫视",内蒙古卫视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227181/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanEcon" tvg-name="四川经济" group-title="四川地市",四川经济
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227415/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanCulture" tvg-name="四川文化旅游" group-title="四川地市",四川文化旅游
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227413/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanNews" tvg-name="四川新闻" group-title="四川地市",四川新闻
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227411/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanMovie" tvg-name="四川影视文艺" group-title="四川地市",四川影视文艺
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227409/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanKids" tvg-name="四川妇女儿童" group-title="四川地市",四川妇女儿童
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227405/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanEdu" tvg-name="四川科教" group-title="四川地市",四川科教
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227936/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanRural" tvg-name="四川乡村" group-title="四川地市",四川乡村
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227403/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanEmei" tvg-name="四川峨眉电影" group-title="四川地市",四川峨眉电影
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227942/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SichuanShopping" tvg-name="四川星空购物" group-title="四川地市",四川星空购物
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227407/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChengduMain" tvg-name="成都综合" group-title="四川地市",成都综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227495/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChengduEcon" tvg-name="成都经济" group-title="四川地市",成都经济
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227949/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChengduLife" tvg-name="成都生活" group-title="四川地市",成都生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227950/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChengduMovie" tvg-name="成都影视" group-title="四川地市",成都影视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227951/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChengduPublic" tvg-name="成都公共" group-title="四川地市",成都公共
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227587/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChengduKids" tvg-name="成都少儿" group-title="四川地市",成都少儿
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227953/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChengduDailyShop" tvg-name="成都每日购物" group-title="四川地市",成都每日购物
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227920/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="DeyangNews" tvg-name="德阳新闻综合" group-title="四川地市",德阳新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228079/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="DeyangEdu" tvg-name="德阳文旅科教" group-title="四川地市",德阳文旅科教
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227555/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="MianyangNews" tvg-name="绵阳新闻综合" group-title="四川地市",绵阳新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227521/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="MianyangEdu" tvg-name="绵阳科教生活" group-title="四川地市",绵阳科教生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228087/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LuzhouNews" tvg-name="泸洲新闻综合" group-title="四川地市",泸洲新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227529/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LuzhouEdu" tvg-name="泸州科教生活" group-title="四川地市",泸州科教生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228092/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GuangyuanMain" tvg-name="广元综合" group-title="四川地市",广元综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227531/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GuangyuanLife" tvg-name="广元文化生活" group-title="四川地市",广元文化生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228081/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SuiningMain" tvg-name="遂宁综合" group-title="四川地市",遂宁综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227533/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="SuiningLife" tvg-name="遂宁文化生活" group-title="四川地市",遂宁文化生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228091/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LeshanNews" tvg-name="乐山新闻综合" group-title="四川地市",乐山新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227537/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LeshanLife" tvg-name="乐山文旅生活" group-title="四川地市",乐山文旅生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228083/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="MeishanMain" tvg-name="眉山综合" group-title="四川地市",眉山综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227539/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="MeishanRural" tvg-name="眉山文旅乡村" group-title="四川地市",眉山文旅乡村
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228085/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="YibinNews" tvg-name="宜宾新闻综合" group-title="四川地市",宜宾新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227541/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="YibinPublic" tvg-name="宜宾公共频道" group-title="四川地市",宜宾公共频道
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228093/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GuanganNews" tvg-name="广安新闻综合" group-title="四川地市",广安新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227543/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GuanganRural" tvg-name="广安文旅乡村" group-title="四川地市",广安文旅乡村
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228090/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ZiyangNews" tvg-name="资阳新闻综合" group-title="四川地市",资阳新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227547/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GanziMain" tvg-name="甘孜综合" group-title="四川地市",甘孜综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227966/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LiangshanNews" tvg-name="凉山新闻综合" group-title="四川地市",凉山新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227551/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LiangshanYi" tvg-name="凉山彝语综合" group-title="四川地市",凉山彝语综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227553/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="BazhongMain" tvg-name="巴中综合" group-title="四川地市",巴中综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227557/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="BazhongLife" tvg-name="巴中文旅生活" group-title="四川地市",巴中文旅生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228088/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="AbaTV" tvg-name="阿坝电视台" group-title="四川地市",阿坝电视台
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227561/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="AbaTibetan" tvg-name="阿坝电视台藏语" group-title="四川地市",阿坝电视台藏语
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227563/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="DazhouNews" tvg-name="达州新闻综合" group-title="四川地市",达州新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227581/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="DazhouLife" tvg-name="达州文化生活" group-title="四川地市",达州文化生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228077/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="NanchongMain" tvg-name="南充综合" group-title="四川地市",南充综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227805/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="NanchongEdu" tvg-name="南充科教生活" group-title="四川地市",南充科教生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228094/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ZigongMain" tvg-name="自贡综合" group-title="四川地市",自贡综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227930/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ZigongLife" tvg-name="自贡文化生活" group-title="四川地市",自贡文化生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228100/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="NeijiangMain" tvg-name="内江综合" group-title="四川地市",内江综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227932/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="NeijiangEdu" tvg-name="内江科教生活" group-title="四川地市",内江科教生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228089/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="Ya'anNews" tvg-name="雅安新闻綜合" group-title="四川地市",雅安新闻綜合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228086/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="Ya'anLife" tvg-name="雅安文化生活" group-title="四川地市",雅安文化生活
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228098/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="PanzhihuaNews" tvg-name="攀枝花新闻综合" group-title="四川地市",攀枝花新闻综合
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228084/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CHCFan" tvg-name="CHC影迷电影" group-title="数字/付费",CHC影迷电影
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227981/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CHCAction" tvg-name="CHC动作电影" group-title="数字/付费",CHC动作电影
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227984/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CHCFamily" tvg-name="CHC家庭影院" group-title="数字/付费",CHC家庭影院
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227986/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="ChinaTraffic" tvg-name="中国交通" group-title="数字/付费",中国交通
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227499/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="HappyFishing" tvg-name="快乐垂钓" group-title="数字/付费",快乐垂钓
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227965/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="PioneerPingyu" tvg-name="先锋乒羽" group-title="数字/付费",先锋乒羽
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227967/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LaughTheater4K" tvg-name="欢笑剧场 4K" group-title="数字/付费",欢笑剧场 4K
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227970/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="WealthWorld" tvg-name="财富天下" group-title="数字/付费",财富天下
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227971/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GoldenSchool" tvg-name="金色学堂" group-title="数字/付费",金色学堂
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227973/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="TeaChannel" tvg-name="茶频道" group-title="数字/付费",茶频道
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227974/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="JoyTravel" tvg-name="乐游频道" group-title="数字/付费",乐游频道
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227975/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="LegalWorld" tvg-name="法治天地" group-title="数字/付费",法治天地
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227976/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="AnimeShow" tvg-name="动漫秀场" group-title="数字/付费",动漫秀场
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227977/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="GreatMovies" tvg-name="精彩影视" group-title="数字/付费",精彩影视
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227980/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="CalligraphyArt" tvg-name="书画频道" group-title="数字/付费",书画频道
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227982/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="BeijingDoc" tvg-name="北京纪实科教" group-title="数字/付费",北京纪实科教
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221228069/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="JinyingCartoon" tvg-name="金鹰卡通" group-title="数字/付费",金鹰卡通
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227149/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="KakuKids" tvg-name="北京卡酷少儿" group-title="数字/付费",北京卡酷少儿
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227189/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="JinyingDoc" tvg-name="金鹰纪实" group-title="数字/付费",金鹰纪实
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227371/1.m3u8#audio-track=1
+
+#EXTINF:-1 tvg-id="PandaTV" tvg-name="爱看熊猫TV" group-title="数字/付费",爱看熊猫TV
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227988/1.m3u8#audio-track=1

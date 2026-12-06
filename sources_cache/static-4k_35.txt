@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA-SEQUENCE:598604964
+#EXT-X-TARGETDURATION:5
+#EXTINF:4.000,
+cp2-598604964.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
+#EXTINF:4.000,
+cp2-598604965.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
+#EXTINF:4.000,
+cp2-598604966.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
