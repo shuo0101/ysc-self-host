@@ -1,9 +1,9 @@
 {
  "name": "static-list#41",
  "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
- "bytes": 32692,
- "cached_at": "2026-12-06T10:21:10",
+ "bytes": 33663,
+ "cached_at": "2026-12-10T02:26:20",
  "status": 200,
- "elapsed": 0.33,
- "entries": 159
+ "elapsed": 0.31,
+ "entries": 164
 }

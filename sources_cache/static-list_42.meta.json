@@ -2,8 +2,8 @@
  "name": "static-list#42",
  "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
  "bytes": 3785,
- "cached_at": "2026-12-06T10:21:11",
+ "cached_at": "2026-12-10T02:26:21",
  "status": 200,
- "elapsed": 0.31,
+ "elapsed": 0.33,
  "entries": 18
 }

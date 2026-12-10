@@ -2,8 +2,8 @@
  "name": "local/影视仓带台标EPG.m3u",
  "url": "/data/data/com.termux/files/home/ysc-self-host/inputs/影视仓带台标EPG.m3u",
  "bytes": 2132786,
- "cached_at": "2026-12-06T10:21:45",
+ "cached_at": "2026-12-10T02:27:37",
  "status": 200,
- "elapsed": 0.04,
+ "elapsed": 0.01,
  "entries": 8509
 }

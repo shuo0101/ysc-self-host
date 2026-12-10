@@ -1,10 +1,19 @@
-# ── 探测结果缓存：短期数据，不入库 ──
-#  TTL 只有 10 分钟，每次运行都会整体重写。
-#  几 MB 的文件每天提交上百次，只会让仓库体积暴涨、diff 全是噪声。
-sources_cache/probe_cache.json
-# ── 缓存运行期临时文件 ──
-sources_cache/*.tmp
-# ── Python ──__pycache__/*.py[cod].venv/venv/*.egg-info/
+
+# ── Python ──
+# ── 不入库的 EPG 原文（只留手机本地，压缩版照常提交）──
+# ── 探测临时文件（目录本身要入库，只忽略这两项）──
 # ── 本地调试产物 ──
-cache/*.log.DS_StoreThumbs.db
-sources_cache/
+*.egg-info/
+*.log
+*.py[cod]
+.DS_Store
+.venv/
+Thumbs.db
+__pycache__/
+cache/
+epg_cache/epg.xml
+output/epg-history.xml
+output/epg.xml
+sources_cache/*.tmp
+sources_cache/probe_cache.json
+venv/

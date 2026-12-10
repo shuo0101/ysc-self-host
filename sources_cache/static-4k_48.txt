@@ -1,10 +1,10 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-MEDIA-SEQUENCE:598776666
+#EXT-X-MEDIA-SEQUENCE:598855956
 #EXT-X-TARGETDURATION:5
 #EXTINF:4.000,
-cp2-598776666.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
+cp2-598855956.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
 #EXTINF:4.000,
-cp2-598776667.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
+cp2-598855957.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
 #EXTINF:4.000,
-cp2-598776668.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
+cp2-598855958.ts?ctyun_app=jishi&ctyun_stream=cp2&ctyun_rate=0.000
